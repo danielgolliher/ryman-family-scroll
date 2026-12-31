@@ -1,6 +1,7 @@
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s)),E=window.ENTRIES, by=Object.fromEntries(E.map(a=>[a.id,a]));
 const icons={
+share:'M12 15V2m-5 5 5-5 5 5M7 10H4v11h16V10h-3',
 scroll:'M5 4h13a3 3 0 0 1 3 3v2h-4M8 7a3 3 0 0 0-6 0v10a3 3 0 0 0 3 3h14a2.5 2.5 0 0 0 0-5H8v2.4a2.6 2.6 0 0 1-5 1M17 15V7a3 3 0 0 1 1-3M8 7v8',
 tree:'M9 3h6v5H9zM2 16h6v5H2zM16 16h6v5h-6zM12 8v4M5 16v-4h14v4',
 book:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
@@ -41,6 +42,19 @@ function connections(a){
  if(sib.length&&a.type==='entry')html+='<details><summary>Siblings on this branch ('+sib.length+')</summary><div class="genealogy">'+sib.map(entryLink).join('')+'</div></details>';
  html+=group('Also on the scroll',related(a),'book');return html;
 }
+const inspector=$('#inspector'),compact=matchMedia('(max-width:815px)'),coarse=matchMedia('(any-pointer:coarse)');
+function foldDetails(closed){
+ inspector.classList.toggle('closed',closed);
+ $('#fold').setAttribute('aria-expanded',String(!closed));
+}
+function showSection(links){
+ inspector.classList.toggle('show-links',links);
+ $('#entryTab').setAttribute('aria-pressed',String(!links));
+ $('#linksTab').setAttribute('aria-pressed',String(links));
+ card.scrollTop=0;
+}
+$('#entryTab').onclick=()=>{foldDetails(false);showSection(false)};
+$('#linksTab').onclick=()=>{foldDetails(false);showSection(true)};
 function details(a){
  $('#state').innerHTML=icon(peek?'cursor':'pin',15)+(peek?'Preview':'Selected entry');
  const conn=connections(a);
@@ -49,7 +63,28 @@ function details(a){
  const cleanText=a.text.startsWith(a.name+'\n')?a.text.slice(a.name.length+1):a.text===a.name?'':a.text;
  card.innerHTML='<div class="eyebrow">'+label(a)+'</div><h1>'+esc(a.name)+'</h1>'+brief+'<div class="bodytext">'+esc(cleanText)+'</div>'+(a.note?'<p class="callout">'+esc(a.note)+'</p>':'')+'<button id="jump">'+icon('locate',17)+(mode==='scroll'?'Focus on scroll':'View on scroll')+'</button>'+(conn?'<div class="connections"><h2>Connections</h2>'+conn+'</div>':'');
  $('#jump').onclick=()=>select(a,'scroll',true);
- card.scrollTop=0;drawMarks();
+ if(!peek&&conn){
+  const family=[],parent=by[a.parent],count=children(a).filter(k=>k.type==='entry').length;
+  if(parent){
+   const role=a.type==='marriage'?'Marriage of':parent.type==='marriage'?'From':a.id==='adopted'?'Adoptive family':'Parent';
+   family.push(role+' · '+parent.name);
+  }
+  if(count)family.push(count+(count===1?' child':' children'));
+  if(family.length){
+   $('#jump').insertAdjacentHTML('beforebegin','<button id="familySummary">'+icon('tree',16)+'<span>'+esc(family.join(' · '))+'</span>'+icon('right',16)+'</button>');
+   $('#familySummary').onclick=()=>showSection(true);
+  }
+ }
+ if(!peek&&navigator.share&&location.protocol==='https:'){
+  $('#jump').insertAdjacentHTML('afterend','<button id="shareEntry" aria-label="Share this entry">'+icon('share',17)+'Share</button>');
+  $('#shareEntry').onclick=async()=>{
+   const url=location.href;
+   try{await navigator.share({title:document.title,url})}
+   catch(error){if(error.name!=='AbortError')window.prompt('Copy the link to this entry',url)}
+  };
+ }
+ $('#linksTab').hidden=!conn;
+ showSection(false);drawMarks();
 }
 card.addEventListener('click',e=>{const id=e.target.closest('[data-id]')?.dataset.id;if(id)select(by[id],mode)});
 const hits=[...E].sort((a,b)=>a.rect[2]*a.rect[3]-b.rect[2]*b.rect[3]);
@@ -94,9 +129,16 @@ function lineHit(x,y){
  return best
 }
 
-function hit(x,y){
- const pad=Math.min(10,3/scale)
- return hits.find(({rect:[l,t,w,h]})=>x>=l&&x<=l+w&&y>=t&&y<=t+h)||hits.find(({rect:[l,t,w,h]})=>x>=l-pad&&x<=l+w+pad&&y>=t-pad&&y<=t+h+pad)||lineHit(x,y)
+function hit(x,y,touch=false){
+ const exact=hits.find(({rect:[l,t,w,h]})=>x>=l&&x<=l+w&&y>=t&&y<=t+h);
+ if(exact)return exact;
+ // Resolve near misses by distance, so a larger touch target never masks another name.
+ let best,dist=touch?Math.min(56,15/scale):Math.min(10,3/scale);
+ for(const a of hits){
+  const [l,t,w,h]=a.rect,d=Math.hypot(x-clamp(x,l,l+w),y-clamp(y,t,t+h));
+  if(d<dist){dist=d;best=a}
+ }
+ return best||lineHit(x,y)
 }
 function drawMarks(){
  if(mode!=='scroll')return;
@@ -104,9 +146,10 @@ function drawMarks(){
  function mark(item,cls){if(!item)return '';const [x,y,w,h]=item.rect,p=clamp(4/scale,2,10);return '<div class="'+cls+'" style="left:'+(x-p)+'px;top:'+(y-p)+'px;width:'+(w+p*2)+'px;height:'+(h+p*2)+'px"></div>'}
  marks.style.setProperty('--bw',Math.min(7,1.9/scale)+'px');
  const path=strokes[a.id];let trace='';
- if(peek&&path){let left=path[0][0],right=path.at(-1)[0];
+ const showRelated=peek||(!opening&&(compact.matches||coarse.matches));
+ if(showRelated&&path){let left=path[0][0],right=path.at(-1)[0];
  trace='<svg style="position:absolute;top:0;left:'+left+'px;overflow:visible" width="'+(right-left)+'" height="1200"><polyline fill="none" stroke="#a6671c" stroke-linecap="round" stroke-width="'+Math.min(17,3.8/scale)+'" opacity=".68" points="'+path.map(([x,y])=>(x-left)+','+y).join(' ')+'"/></svg>'}
- marks.innerHTML=trace+(peek?[by[a.parent],...children(a),...related(a),by[a.twin]].filter(Boolean).map(b=>mark(b,'linked')).join(''):'')+mark(a,peek?'preview':'');
+ marks.innerHTML=trace+(showRelated?[by[a.parent],...children(a),...related(a),by[a.twin]].filter(Boolean).map(b=>mark(b,'linked')).join(''):'')+mark(a,peek?'preview':'');
 }
 function hover(a){
  if(a===selected)a=null;
@@ -138,7 +181,7 @@ const fitScale=()=>Math.min(viewer.clientWidth/width,viewer.clientHeight/height)
 function startView(){
  const w=viewer.clientWidth,h=viewer.clientHeight;
  if(mode==='scroll'){
-  cx=14660;cy=632;scale=Math.min(Math.max(w/2420,.30),h/1280);zoomBase=1
+  cx=14660;cy=632;scale=Math.min(Math.max(w/2420,.30),h/(compact.matches?1020:1280));zoomBase=1
  }else if(mode==='tree'){
   scale=Math.max(.73,Math.min(1,w/width,h/height));cx=Math.min(width*.5,w/scale*.5);cy=height/2;zoomBase=1
  }
@@ -162,19 +205,20 @@ function zoom(f,x=viewer.clientWidth/2,y=viewer.clientHeight/2){
  opening=false;const s=limit(scale*f);cx+=(x-viewer.clientWidth/2)*(1/scale-1/s);cy+=(y-viewer.clientHeight/2)*(1/scale-1/s);scale=s;render()
 }
 function buildTree(){
- positions={};const next=[];let maxDepth=0;let lines='',nodes='';
+ positions={};let nextLeaf=57,maxDepth=0;let lines='',nodes='';
  function layout(a,d){
   const x=36+d*296;maxDepth=Math.max(maxDepth,d);
   const kids=expanded.has(a.id)?children(a):[],ys=kids.map(k=>layout(k,d+1));
-  const y=Math.max(next[d]||57,ys.length?(ys[0]+ys.at(-1))/2:57);
-  next[d]=y+96;
+  // Reserve a row for each visible leaf, then center each parent on its children.
+  const y=ys.length?(ys[0]+ys.at(-1))/2:nextLeaf;
+  if(!ys.length)nextLeaf+=96;
   positions[a.id]=[x,y-41];
   ys.forEach(z=>lines+='<path d="M'+(x+236)+' '+y+' C'+(x+277)+' '+y+' '+(x+252)+' '+z+' '+(x+296)+' '+z+'"/>');
   const fold=a.children.length?'<button class="branch" aria-expanded="'+expanded.has(a.id)+'" aria-label="'+(kids.length?'Collapse ':'Expand ')+esc(a.name)+'" data-toggle="'+a.id+'">'+(kids.length?'−':'+')+'</button>':'';
   nodes+='<div tabindex="0" role="button" class="person '+(selected===a?'sel':'')+'" data-id="'+a.id+'" style="left:'+x+'px;top:'+(y-41)+'px"><span>'+esc(a.name)+'<small>'+esc(secondary(a)||label(a))+'</small></span>'+fold+'</div>';
   return y
  }
- layout(by.george,0);width=maxDepth*296+312;height=Math.max(...next)-37;
+ layout(by.george,0);width=maxDepth*296+312;height=nextLeaf-37;
  canopy.innerHTML='<svg width="'+width+'" height="'+height+'" fill="none" stroke="#829987" stroke-width="1.7">'+lines+'</svg>'+nodes
 }
 function reveal(a){let n=a;while(n){expanded.add(n.id);n=by[n.parent]}buildTree()}
@@ -185,7 +229,7 @@ reading.addEventListener('click',e=>{const id=e.target.closest('[data-id]')?.dat
 function select(a,view=mode,close=false,stay=false){
  if(!a)return;
  if(view==='tree'&&a.type==='document')view='scroll';
- selected=a;peek=null;opening=false;$('#inspector').classList.remove('closed');closePanels();q.value="";const changed=view!==mode;
+ selected=a;peek=null;opening=false;foldDetails(false);closePanels();q.value="";const changed=view!==mode;
  setView(view);if(view==='tree'){reveal(a);if(changed)scale=.92}
  if(stay&&view==='text'){$$('.record.sel').forEach(r=>r.classList.remove('sel'));$('#rec-'+a.id).classList.add('sel')}
  else if(!stay)focusOn(a,close);else render();
@@ -195,11 +239,12 @@ function setView(v){
  mode=v;$('#work').className=v;sheet.hidden=atlas.hidden=v!=='scroll';canopy.hidden=v!=='tree';
  viewer.hidden=$('#tools').hidden=$('#hint').hidden=v==='text';reading.hidden=v!=='text';
  if(v==='scroll'){width=W;height=H}viewer.setAttribute('aria-label',v==='tree'?'Family tree. Use the plus buttons to expand each branch.':'Scroll viewer. Use arrow keys to pan, plus and minus to zoom.');
- $('#hint span').textContent=v==='tree'?'Drag to move · Use + to open a branch':matchMedia('(pointer:coarse)').matches?'Drag to move · Pinch to zoom · Tap to read':'Drag to move · Hover to read · Click to select';
+ $('#hint span').textContent=v==='tree'?'Drag to move · Use + to open a branch':coarse.matches||compact.matches?'Tap a name to read · Pinch to zoom':'Drag to move · Hover to read · Click to select';
  $('#hint').style.opacity=opening?'1':'0';
  $$('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.view===v);b.setAttribute('aria-pressed',b.dataset.view===v)});
 }
 function home(v='scroll'){
+ foldDetails(false);
  if(v==='tree')expanded=new Set(['george','peter']);
  q.value='';selected=by.george;peek=null;opening=true;setView(v);if(v==='tree')buildTree();
  startView();details(selected);history.replaceState(null,'','#'+v+'/george')
@@ -213,12 +258,12 @@ $$('nav button').forEach(b=>b.onclick=()=>{const v=b.dataset.view;if(v===mode)re
 $('#brand').onclick=()=>home();$('#home').onclick=()=>home(mode);$('#percent').onclick=()=>zoom(1/scale);
 $('#plus').onclick=()=>zoom(1.45);$('#minus').onclick=()=>zoom(1/1.45);
 $('#fit').onclick=()=>{opening=false;cx=width/2;cy=height/2;scale=fitScale();render()};
-$('#fold').onclick=()=>{$('#inspector').classList.toggle('closed')};
+$('#fold').onclick=()=>foldDetails(!inspector.classList.contains('closed'));
 function next(step){let list=mode==='tree'?E.filter(a=>a.type!=='document'):E;select(list[(list.indexOf(selected)+step+list.length)%list.length])}
 $('#prev').onclick=()=>next(-1);$('#next').onclick=()=>next(1);
 const pointers=new Map();let moved=false,pick=null;
 function local(e,el=viewer){const r=el.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
-function atPoint(x,y){return hit(cx+(x-viewer.clientWidth/2)/scale,cy+(y-viewer.clientHeight/2)/scale)}
+function atPoint(x,y,touch){return hit(cx+(x-viewer.clientWidth/2)/scale,cy+(y-viewer.clientHeight/2)/scale,touch)}
 function mid(){let [a,b]=[...pointers.values()];return [(a[0]+b[0])/2,(a[1]+b[1])/2,Math.hypot(a[0]-b[0],a[1]-b[1])]}
 viewer.onpointerdown=e=>{
  if(e.button!==0)return;viewer.setPointerCapture(e.pointerId);const p=local(e);
@@ -232,7 +277,7 @@ viewer.onpointermove=e=>{
   if(e.pointerType==='mouse'&&mode==='scroll'&&!pointers.size){let a=atPoint(x,y);hover(a||null);viewer.style.cursor=a?'pointer':'grab'}return
  }
  const old=pointers.get(e.pointerId);let dx=x-old[0],dy=y-old[1];
- if(!moved&&Math.hypot(dx,dy)<4)return;
+ if(!moved&&Math.hypot(dx,dy)<(e.pointerType==='touch'?10:4))return;
  moved=true;opening=false;viewer.classList.add('dragging');hover(null);$('#hint').style.opacity='0';
  if(pointers.size>1){
   let a=mid();pointers.set(e.pointerId,[x,y]);let b=mid();dx=b[0]-a[0];dy=b[1]-a[1];
@@ -246,7 +291,8 @@ function toggleBranch(id){
  buildTree();cy+=positions[id][1]-p[1];
  if(expanded.has(id)){
    const right=positions[id][0]+566;cx=Math.max(cx,right-viewer.clientWidth/scale/2);
-   cy=positions[id][1]+41
+   const first=positions[by[id].children[0]];
+   cy=Math.min(positions[id][1]+41,first[1]+viewer.clientHeight/scale/2-14)
  }
  opening=false;render()
 }
@@ -254,12 +300,23 @@ viewer.onpointerup=e=>{
  if(!pointers.has(e.pointerId))return;
  pointers.delete(e.pointerId);viewer.classList.remove('dragging');
  if(moved||pointers.size)return;
- if(mode==='tree'&&pick){if(pick.dataset.toggle)toggleBranch(pick.dataset.toggle);else select(by[pick.dataset.id],mode,false,true)}
- else if(mode==='scroll'){const a=atPoint(...local(e));if(a){select(a,'scroll',false,true);$('#hint').style.opacity='0'}}
+ const touch=e.pointerType!=='mouse';
+ if(mode==='tree'&&pick){
+  if(pick.dataset.toggle)toggleBranch(pick.dataset.toggle);
+  else select(by[pick.dataset.id],mode,false,!touch)
+ }
+ else if(mode==='scroll'){
+  const a=atPoint(...local(e),touch);
+  if(a){
+   const refocus=touch&&(inspector.classList.contains('closed')||scale<.16);
+   select(a,'scroll',false,!refocus);
+   $('#hint').style.opacity='0'
+  }
+ }
 }
 viewer.onpointercancel=()=>{pointers.clear();viewer.classList.remove('dragging')};
 viewer.onpointerleave=()=>{if(!pointers.size)hover(null)};
-viewer.ondblclick=e=>{if(mode==='scroll')zoom(1.65,...local(e))};
+viewer.ondblclick=e=>{if(mode==='scroll'&&!e.sourceCapabilities?.firesTouchEvents&&!coarse.matches)zoom(1.65,...local(e))};
 viewer.addEventListener('wheel',e=>{
  e.preventDefault();hover(null);opening=false;$('#hint').style.opacity='0';
  if(e.shiftKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)&&!e.ctrlKey){cx+=(e.deltaX||e.deltaY)/scale;render()}
@@ -322,3 +379,8 @@ function loadPage(){
 }
 loadPage();window.onhashchange=loadPage;
 new ResizeObserver(()=>{if(mode!=='text'){if(opening)startView();else render()}}).observe(viewer);
+if(window.visualViewport){
+ const fitResults=()=>document.documentElement.style.setProperty('--visible',window.visualViewport.height+'px');
+ window.visualViewport.addEventListener('resize',fitResults);
+ fitResults();
+}

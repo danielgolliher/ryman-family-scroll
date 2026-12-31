@@ -134,3 +134,103 @@ details[open] summary{margin-bottom:10px}
 .previewlinks strong{display:block;font-weight:600;color:#76501b}
 @media(min-width:1121px) and (max-width:1370px){kbd{display:none}}
 @media(max-width:1120px) and (min-width:816px){#find{width:208px}#find input{font-size:.84rem}#find:focus-within{width:238px}}
+
+/* Keep the name visible when switching between the entry and its relatives. */
+#bar #sections{display:none}
+button,summary,a{touch-action:manipulation}
+#card{min-height:0;overflow-anchor:none}
+#marks{pointer-events:none}
+@media (any-pointer:coarse),(max-width:815px){
+ #bar .icon,.icon{width:44px;height:44px}
+ #tools button,.row,summary{min-height:44px}
+ #find input{font-size:16px}
+ .branch{right:-23px;top:17px;width:48px;height:48px;font-size:1.2rem}
+ .branch:after{content:"";position:absolute;inset:-6px;border-radius:50%}
+ #canopy .person{padding-right:27px}
+ #results{max-height:min(60dvh,calc(var(--visible,100dvh) - 85px))}
+ #work #tools{position:static;align-self:stretch;justify-content:space-evenly;flex-shrink:0;background:#f8f7f1;border:0;border-top:1px solid #cec8b9;border-radius:0;box-shadow:none;padding:0}
+ #tools button{flex:1}
+ #atlas{padding:2px 12px 8px;border-top:0}
+ #work{--rail:54px}
+ #work.tree #hint{display:none}
+ #work #hint{left:50%;transform:translateX(-50%);bottom:calc(var(--rail) + 53px);white-space:nowrap;right:auto}
+ #bar #sections{display:flex;height:100%;gap:16px}
+ #bar #state{display:none}
+ #sections button{height:100%;font-weight:550;font-size:.93rem;color:#53665e;position:relative;gap:6px}
+ #sections button[aria-pressed=true]{color:var(--green);font-weight:650}
+ #sections button[aria-pressed=true]:after{content:"";height:3px;background:var(--green);position:absolute;inset:auto 0 -1px}
+ #bar{padding:0 6px 0 16px;height:47px}
+ #card .connections{display:none;margin:12px 0 0;padding:0}
+ #card .connections h2,.show-links #card :is(.bodytext,.callout,#jump,.previewlinks){display:none}
+ .show-links #card .connections{display:block}
+ #card .group{margin:14px 0 2px;font-size:.9rem}
+ #card .row{padding:10px 0}
+ #card summary{display:flex;align-items:center;margin-top:8px;font-size:1rem}
+ #card summary:before{content:"▸";margin-right:8px}
+ #card details[open] summary:before{content:"▾"}
+ #jump{min-height:44px;padding:8px 13px}
+ #card{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+ aside{width:clamp(336px,34vw,420px)}
+}
+@media(max-width:815px){
+ #work{min-height:0}
+ #find{width:44px;padding-left:12px}
+ .access{gap:0}
+ #find input{font-size:16px}
+ aside{height:clamp(214px,35dvh,390px);width:100%;flex-shrink:0}
+ aside.closed{height:48px}
+ #hint{display:flex}
+ #card{padding-top:14px}
+ #card .bodytext{font-size:1.12rem;line-height:1.44}
+ #card h1{font-size:1.78rem;margin:6px 0 8px}
+}
+@media(max-width:365px),(min-width:816px) and (max-width:990px) and (any-pointer:coarse){
+ #bar #sections{gap:12px}
+ #sections button{font-size:.87rem}
+ #sections svg{display:none}
+ #bar{padding:0 2px 0 12px}
+}
+@media(max-width:365px){
+ nav{gap:14px}
+ #brand{font-size:1.17rem;gap:4px}
+ #brand svg{width:27px}
+}
+@media(max-height:675px) and (max-width:815px){
+ #atlas{display:none}#work{--rail:0px}
+ #card h1{font-size:1.5rem}
+}
+@media(max-height:540px) and (orientation:landscape) and (max-width:960px){
+ main{flex-direction:row}
+ #atlas,#hint{display:none}
+ #work{--rail:0px}
+ aside{width:clamp(290px,40vw,350px);height:100%;border-left:1px solid #c7c6b9;border-top:none}
+ aside.closed{height:100%;width:48px}
+ aside.closed #bar #sections,aside.closed #prev,aside.closed #next{display:none}
+ #fold{transform:rotate(-90deg)}
+ aside.closed #fold{transform:rotate(90deg)}
+ #bar{padding:0 1px 0 7px}
+ #bar #sections{gap:10px}
+ #sections button{font-size:.85rem}
+ #sections svg{display:none}
+ #card{padding:12px 14px 28px}
+ #card h1{font-size:1.55rem}
+ nav button svg{display:none}
+ header{display:flex;height:52px;padding:0 8px}
+ #brand span{display:none}
+ nav{gap:18px;height:100%}
+}
+#familySummary,#shareEntry{display:none}
+@media (any-pointer:coarse),(max-width:815px){
+ #familySummary,#shareEntry{display:inline-flex;color:var(--green);font-weight:550;font-size:.9rem;min-height:44px}
+ #familySummary{text-align:left;width:100%}
+ #familySummary span{flex:1}
+ #shareEntry{padding:8px 10px;margin-left:8px}
+ #card #jump{margin-top:6px}
+ .show-links #card :is(#familySummary,#shareEntry){display:none}
+ #work #hint{animation:fadeHint 6s both}
+ @keyframes fadeHint{0%,88%{visibility:visible}100%{visibility:hidden}}
+}
+@media(max-height:540px) and (orientation:landscape) and (max-width:960px){
+ #fold{display:flex}
+ aside.closed article{display:none}
+}
