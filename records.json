@@ -1,0 +1,5372 @@
+[
+  {
+    "id": "title",
+    "parent": "",
+    "rect": [
+      14502,
+      70,
+      972,
+      130
+    ],
+    "name": "The Ryman Family",
+    "text": "The Ryman Family\nby Lorena Kennedy[?]\nFeb., 1942",
+    "note": "The signature is faint, especially the first letter of the surname.",
+    "type": "document",
+    "spouses": [],
+    "twin": "",
+    "related": [
+      "history",
+      "george"
+    ],
+    "generation": 0,
+    "children": []
+  },
+  {
+    "id": "history",
+    "parent": "",
+    "rect": [
+      13624,
+      196,
+      2088,
+      222
+    ],
+    "name": "Family history",
+    "text": "The Ryman family in Europe, spelling the name Reimann, lived chiefly in Prussia. George Ryman, founder of the\nRyman family in the United States, came from Warmbrunn[?], Liegnitz, province of Silesia, and settled in New Jersey, not\nfar from Easton, Penna., about 1750. The family has been distinguished for faithfulness, Christian attitude[?], strong family\nattachments, success in their chosen walks in life. They have been prominent factors in the history of their home places. Many\nhave been soldiers, lawyers, teachers. While the family began in the East, some went to the South, some to the Middle West,\nsome to the far West.",
+    "note": "The spelling of the Silesian town and the word after “Christian” are difficult to read.",
+    "type": "document",
+    "spouses": [],
+    "twin": "",
+    "related": [
+      "title",
+      "george"
+    ],
+    "generation": 0,
+    "children": []
+  },
+  {
+    "id": "nothing",
+    "parent": "",
+    "rect": [
+      14894,
+      579,
+      241,
+      35
+    ],
+    "name": "Note on three children",
+    "text": "Nothing known",
+    "note": "The brace groups John, Jacob and Kate.",
+    "type": "document",
+    "spouses": [],
+    "twin": "",
+    "related": [
+      "john",
+      "jacob",
+      "kate"
+    ],
+    "generation": 0,
+    "children": []
+  },
+  {
+    "id": "george",
+    "parent": "",
+    "rect": [
+      14342,
+      425,
+      609,
+      63
+    ],
+    "name": "George Ryman",
+    "text": "George Ryman married Kate Motley",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Kate Motley"
+    ],
+    "twin": "",
+    "related": [
+      "history",
+      "title"
+    ],
+    "generation": 1,
+    "children": [
+      "peter",
+      "john",
+      "jacob",
+      "kate"
+    ]
+  },
+  {
+    "id": "peter",
+    "parent": "george",
+    "rect": [
+      13668,
+      496,
+      1018,
+      163
+    ],
+    "name": "Peter",
+    "text": "Peter\nBorn in New Jersey, 1776. Lawyer. Married Mary Sweazy who was\nborn 1780, died 1854. She was daughter of Richard Sweazy. They\nlived near Hope, Warren Co., N. J. Moved to Dallas, Luzerne Co., Pa., 1814.\nHe died May 17, 1838 – result of a fall.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Mary Sweazy"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 2,
+    "children": [
+      "l1",
+      "l29",
+      "l32",
+      "joseph",
+      "mmatilda",
+      "mhannah",
+      "mjacob",
+      "abram",
+      "rrichard"
+    ]
+  },
+  {
+    "id": "l1",
+    "parent": "peter",
+    "rect": [
+      1078,
+      688,
+      835,
+      110
+    ],
+    "name": "Peter",
+    "text": "Peter\nMarried Mary Sleet[?]\nDied 1836 Shelbyville, Ind. Result of a fall.",
+    "note": "Mary’s surname is faint. Sheet and Fleet are other possible readings.",
+    "type": "entry",
+    "spouses": [
+      "Mary Sleet[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": [
+      "l2"
+    ]
+  },
+  {
+    "id": "l2",
+    "parent": "l1",
+    "rect": [
+      1110,
+      798,
+      835,
+      82
+    ],
+    "name": "Elizabeth",
+    "text": "Elizabeth\nMarried Lowry Lynn. Died in Indianapolis",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Lowry Lynn"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "l3",
+      "l4",
+      "l5"
+    ]
+  },
+  {
+    "id": "l3",
+    "parent": "l2",
+    "rect": [
+      745,
+      904,
+      864,
+      89
+    ],
+    "name": "Mary",
+    "text": "Mary\nMarried John Logan. Died in Indianapolis",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "John Logan"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "l6",
+      "l7",
+      "l8"
+    ]
+  },
+  {
+    "id": "l6",
+    "parent": "l3",
+    "rect": [
+      396,
+      1022,
+      490,
+      78
+    ],
+    "name": "Anna",
+    "text": "Anna\nMarried Ellsworth Farris[?]",
+    "note": "The first letter of Farris is faint.",
+    "type": "entry",
+    "spouses": [
+      "Ellsworth Farris[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "l9",
+      "l10"
+    ]
+  },
+  {
+    "id": "l9",
+    "parent": "l6",
+    "rect": [
+      180,
+      1136,
+      374,
+      130
+    ],
+    "name": "Robert",
+    "text": "Robert\nMarried Margaret —\nRochester, N. Y.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Margaret"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": [
+      "l11"
+    ]
+  },
+  {
+    "id": "l11",
+    "parent": "l9",
+    "rect": [
+      175,
+      1280,
+      303,
+      71
+    ],
+    "name": "Ann Margaret",
+    "text": "Ann Margaret",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l10",
+    "parent": "l6",
+    "rect": [
+      640,
+      1131,
+      394,
+      116
+    ],
+    "name": "Elizabeth",
+    "text": "Elizabeth\nMarried Joseph Moore\nBurbank, Calif.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Joseph Moore"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": [
+      "l12"
+    ]
+  },
+  {
+    "id": "l12",
+    "parent": "l10",
+    "rect": [
+      699,
+      1252,
+      172,
+      62
+    ],
+    "name": "Jo Anne",
+    "text": "Jo Anne",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l7",
+    "parent": "l3",
+    "rect": [
+      1186,
+      1014,
+      423,
+      108
+    ],
+    "name": "Mildred",
+    "text": "Mildred\nMarried Harry W. Ellis\nMilwaukee",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Harry W. Ellis"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "l13",
+      "l14"
+    ]
+  },
+  {
+    "id": "l13",
+    "parent": "l7",
+    "rect": [
+      1096,
+      1143,
+      391,
+      87
+    ],
+    "name": "Harriet",
+    "text": "Harriet\nMarried Wm. Osgood\nSt. Louis",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Wm. Osgood"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": [
+      "l15",
+      "l16"
+    ]
+  },
+  {
+    "id": "l15",
+    "parent": "l13",
+    "rect": [
+      1112,
+      1231,
+      97,
+      37
+    ],
+    "name": "Son",
+    "text": "Son",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l16",
+    "parent": "l13",
+    "rect": [
+      1287,
+      1231,
+      203,
+      43
+    ],
+    "name": "Daughter",
+    "text": "Daughter",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l14",
+    "parent": "l7",
+    "rect": [
+      1524,
+      1131,
+      391,
+      88
+    ],
+    "name": "Charlotte",
+    "text": "Charlotte\nMarried John O’Gorman\nBirmingham, Mich.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "John O’Gorman"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": [
+      "l17",
+      "l18"
+    ]
+  },
+  {
+    "id": "l17",
+    "parent": "l14",
+    "rect": [
+      1577,
+      1220,
+      80,
+      33
+    ],
+    "name": "Son",
+    "text": "Son",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l18",
+    "parent": "l14",
+    "rect": [
+      1720,
+      1219,
+      149,
+      33
+    ],
+    "name": "Daughter",
+    "text": "Daughter",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l8",
+    "parent": "l3",
+    "rect": [
+      1640,
+      1000,
+      416,
+      98
+    ],
+    "name": "Flora",
+    "text": "Flora\nMarried Herbert Bass\nIndianapolis, Los Angeles",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Herbert Bass"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "l19",
+      "l20",
+      "l21",
+      "l22"
+    ]
+  },
+  {
+    "id": "l19",
+    "parent": "l8",
+    "rect": [
+      1933,
+      1099,
+      330,
+      88
+    ],
+    "name": "Lawrence",
+    "text": "Lawrence\nMarried Mary Johnson\nPortland, Ore.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Mary Johnson"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "l20",
+    "parent": "l8",
+    "rect": [
+      2280,
+      1084,
+      304,
+      87
+    ],
+    "name": "Janet",
+    "text": "Janet\nMarried Charles Penzel[?]\nWilmington, Del.",
+    "note": "The initial in Penzel is unclear.",
+    "type": "entry",
+    "spouses": [
+      "Charles Penzel[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": [
+      "l23",
+      "l24"
+    ]
+  },
+  {
+    "id": "l23",
+    "parent": "l20",
+    "rect": [
+      2274,
+      1171,
+      120,
+      42
+    ],
+    "name": "Charles",
+    "text": "Charles",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l24",
+    "parent": "l20",
+    "rect": [
+      2434,
+      1171,
+      97,
+      56
+    ],
+    "name": "John",
+    "text": "John",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l21",
+    "parent": "l8",
+    "rect": [
+      2604,
+      1072,
+      386,
+      89
+    ],
+    "name": "Herbert",
+    "text": "Herbert\nMarried Irene Carter\nManhattan Beach, Calif.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Irene Carter"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": [
+      "l25",
+      "l26",
+      "l27"
+    ]
+  },
+  {
+    "id": "l25",
+    "parent": "l21",
+    "rect": [
+      2607,
+      1161,
+      105,
+      48
+    ],
+    "name": "Janet",
+    "text": "Janet",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l26",
+    "parent": "l21",
+    "rect": [
+      2740,
+      1161,
+      128,
+      35
+    ],
+    "name": "Herbert",
+    "text": "Herbert",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l27",
+    "parent": "l21",
+    "rect": [
+      2880,
+      1161,
+      161,
+      35
+    ],
+    "name": "Randall",
+    "text": "Randall",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l22",
+    "parent": "l8",
+    "rect": [
+      3066,
+      1071,
+      392,
+      93
+    ],
+    "name": "Randall",
+    "text": "Randall\nMarried Dorothy Myers\nIndianapolis",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Dorothy Myers"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": [
+      "l28"
+    ]
+  },
+  {
+    "id": "l28",
+    "parent": "l22",
+    "rect": [
+      3196,
+      1165,
+      90,
+      36
+    ],
+    "name": "Son",
+    "text": "Son",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 8,
+    "children": []
+  },
+  {
+    "id": "l4",
+    "parent": "l2",
+    "rect": [
+      1818,
+      888,
+      358,
+      81
+    ],
+    "name": "Edward",
+    "text": "Edward\nDied in Indianapolis",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "l5",
+    "parent": "l2",
+    "rect": [
+      2177,
+      895,
+      392,
+      119
+    ],
+    "name": "Rose",
+    "text": "Rose\nMarried William Harvey\nDied in Greensburg Ind.",
+    "note": "The short stroke above Rose sits just beyond the end of Elizabeth’s family line. The connection is inferred from its position.",
+    "type": "entry",
+    "spouses": [
+      "William Harvey"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "l29",
+    "parent": "peter",
+    "rect": [
+      2693,
+      686,
+      693,
+      126
+    ],
+    "name": "John",
+    "text": "John\nLawyer of distinction in Indiana\nMarried Minerva —\nLived in Lawrenceburg, Ind. Died 1856",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Minerva"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": [
+      "l30",
+      "l31"
+    ]
+  },
+  {
+    "id": "l30",
+    "parent": "l29",
+    "rect": [
+      2640,
+      822,
+      106,
+      59
+    ],
+    "name": "John",
+    "text": "John",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "l31",
+    "parent": "l29",
+    "rect": [
+      2881,
+      827,
+      558,
+      164
+    ],
+    "name": "Addison",
+    "text": "Addison\nVery famous minstrel. Travelled\nalmost all over the world. Even\nin Australia his coming was\nhailed with delight.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "l32",
+    "parent": "peter",
+    "rect": [
+      3597,
+      690,
+      251,
+      82
+    ],
+    "name": "Eliza",
+    "text": "Eliza\nNever married",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": []
+  },
+  {
+    "id": "joseph",
+    "parent": "peter",
+    "rect": [
+      5158,
+      685,
+      1554,
+      268
+    ],
+    "name": "Joseph Sweazy",
+    "text": "Joseph Sweazy\nBorn 1800[?], Hope, N.J. Married Elizabeth Wardan, daughter of Nathaniel and Lana[?] Wardan, 1822.\nDallas, Pa. First a lawyer, then a teacher. Constable, Overseer of the Poor, Postmaster, Dallas, Pa.\nMoved to Brookville, Ind. 1838. Elizabeth died July 26, 1866. Joseph was a teacher of unusual\nsuccess. If not the first, among the first to have night school; he held one in his home for\nany who could not attend day school. Favorite subjects Mathematics and Astronomy.\nCompiled an arithmetic. Was in demand to address Teachers’ Meetings; for this purpose, he\nwalked from Brookville, Ind. to Cincinnati. Died Feb. 9, 1868.\nBoth were devout Christians – Methodists.",
+    "note": "The last digit of the birth year and the given name of Elizabeth’s mother are difficult to read.",
+    "type": "entry",
+    "spouses": [
+      "Elizabeth Wardan"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": [
+      "l33",
+      "l34",
+      "l35",
+      "lross",
+      "msamantha",
+      "mclarissa",
+      "mcalista",
+      "mabilene",
+      "mminerva",
+      "mcineas",
+      "mpriscilla"
+    ]
+  },
+  {
+    "id": "l33",
+    "parent": "joseph",
+    "rect": [
+      852,
+      1292,
+      660,
+      180
+    ],
+    "name": "Gideon",
+    "text": "Gideon\nBorn Mar. 26, 1823. Married\nSusan Greer, 1850.\nCooper. Hotel proprietor. Cincinnati.\nDied June 13, 1892",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "l36",
+      "l37"
+    ]
+  },
+  {
+    "id": "l36",
+    "parent": "l33",
+    "rect": [
+      637,
+      1486,
+      421,
+      143
+    ],
+    "name": "Robert Fulton",
+    "text": "Robert Fulton —\nLawyer. Cincinnati\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "l37",
+    "parent": "l33",
+    "rect": [
+      1098,
+      1479,
+      591,
+      208
+    ],
+    "name": "James Leroy",
+    "text": "James Leroy\nNewspaper man\nEditor of “Breakfast Table[?]”\nAssistant on “Star” Cincinnati\nDeceased",
+    "note": "The last word of the newspaper title is faint.",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "l34",
+    "parent": "joseph",
+    "rect": [
+      1697,
+      1271,
+      469,
+      208
+    ],
+    "name": "Elias Bowen",
+    "text": "Elias Bowen[?]\nBorn June 15, 1825. Cooper.\nDied of yellow fever, Oct., 1854\nCenterville, St. Mary’s parish,\nLa.",
+    "note": "The final letter in Bowen is faded.",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "l35",
+    "parent": "joseph",
+    "rect": [
+      2196,
+      1268,
+      399,
+      216
+    ],
+    "name": "Martha",
+    "text": "Martha\nBorn Aug. 12, 1827\nMarried Franklin Nevitt\nLawrenceburg, Ind.\nJune 17, 1847\nDied Feb. 7, 1849",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Franklin Nevitt"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "l38"
+    ]
+  },
+  {
+    "id": "l38",
+    "parent": "l35",
+    "rect": [
+      2233,
+      1495,
+      349,
+      123
+    ],
+    "name": "Martha",
+    "text": "Martha\nKilled in infancy in\nrun-away accident",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "lross",
+    "parent": "joseph",
+    "rect": [
+      2736,
+      1267,
+      838,
+      394
+    ],
+    "name": "Alanson Ross",
+    "text": "Alanson Ross\nBorn Jan. 28, 1829. Married Caroline Payne\nFayetteville, Ind., 1849. Had a son. Son and\nwife died 1850. Married Martha Johnson, New\nAlbany, Ind. 1853 or 1854. Martha died 1855,\nleaving a son Elias who died 1876\nMarried Jane Crawford, whose people came\nfrom New Jersey, Cedar Grove, Ind. Mar. 1860.\nCabinet maker. In Civil War. Gardener.\nDied June 25, 1902.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Caroline Payne",
+      "Martha Johnson",
+      "Jane Crawford"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "l41",
+      "l42",
+      "l43",
+      "l40",
+      "l44",
+      "l39",
+      "l45",
+      "l46"
+    ]
+  },
+  {
+    "id": "l41",
+    "parent": "lross",
+    "rect": [
+      1563,
+      1704,
+      352,
+      199
+    ],
+    "name": "John Crawford",
+    "text": "John Crawford\nBorn, 1861\nMarried Carrie Reed\nDallas[?], Pa.[?]\nDied 1922",
+    "note": "The place below Carrie Reed is faded.",
+    "type": "entry",
+    "spouses": [
+      "Carrie Reed"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "l42",
+    "parent": "lross",
+    "rect": [
+      1967,
+      1689,
+      345,
+      157
+    ],
+    "name": "George",
+    "text": "George\nBorn 1867\nMarried Stella Young\nBrookville, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Stella Young"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "l47",
+      "l48",
+      "l49"
+    ]
+  },
+  {
+    "id": "l47",
+    "parent": "l42",
+    "rect": [
+      1772,
+      1903,
+      271,
+      76
+    ],
+    "name": "Son",
+    "text": "Son\nDied in infancy",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "l48",
+    "parent": "l42",
+    "rect": [
+      2051,
+      1859,
+      169,
+      64
+    ],
+    "name": "Elsie May",
+    "text": "Elsie May",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "l49",
+    "parent": "l42",
+    "rect": [
+      2265,
+      1875,
+      195,
+      62
+    ],
+    "name": "Mary Louise",
+    "text": "Mary Louise",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "l43",
+    "parent": "lross",
+    "rect": [
+      2551,
+      1694,
+      371,
+      171
+    ],
+    "name": "Caroline",
+    "text": "Caroline\nBorn 1869\nMarried Wilbur Stant[?]\nRushville, Ind.",
+    "note": "The first two letters in Stant run together.",
+    "type": "entry",
+    "spouses": [
+      "Wilbur Stant[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "l50"
+    ]
+  },
+  {
+    "id": "l50",
+    "parent": "l43",
+    "rect": [
+      2549,
+      1882,
+      362,
+      139
+    ],
+    "name": "Ralph",
+    "text": "Ralph\nDied 1928\nAutomobile accident",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "l40",
+    "parent": "lross",
+    "rect": [
+      2910,
+      1447,
+      491,
+      39
+    ],
+    "name": "Elias",
+    "text": "leaving a son Elias who died 1876",
+    "note": "Mentioned in Alanson Ross’s account of his marriage to Martha Johnson. This passage also appears in his father’s transcription.",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "l44",
+    "parent": "lross",
+    "rect": [
+      3037,
+      1695,
+      622,
+      325
+    ],
+    "name": "Wilbur",
+    "text": "Wilbur\nBorn Aug. 1871\nMarried Mary Elizabeth Powers\nJune, 1905. Muncie, Ind.\nSpanish American War\nWorld War. Judge Advocate. Major.\nTeacher, lawyer.\nDied May, 1928",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Mary Elizabeth Powers"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "l51",
+      "l52"
+    ]
+  },
+  {
+    "id": "l51",
+    "parent": "l44",
+    "rect": [
+      2857,
+      2061,
+      339,
+      106
+    ],
+    "name": "Wilbur Walling",
+    "text": "Wilbur Walling\nBorn Dec. 31, 1908",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "l52",
+    "parent": "l44",
+    "rect": [
+      3201,
+      2023,
+      566,
+      259
+    ],
+    "name": "Mary Elizabeth",
+    "text": "Mary Elizabeth\nBorn July 9, 1911\nMarried Wm. Fred McAllister[?], Jr.\nNov. 15, 1941\nWyoming, Ohio",
+    "note": "The middle letters of McAllister are hard to distinguish.",
+    "type": "entry",
+    "spouses": [
+      "Wm. Fred McAllister[?], Jr."
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "l39",
+    "parent": "lross",
+    "rect": [
+      3165,
+      1344,
+      386,
+      35
+    ],
+    "name": "Son of Caroline Payne",
+    "text": "Had a son. Son and\nwife died 1850.",
+    "note": "Mentioned in Alanson Ross’s account of his marriage to Caroline Payne. No given name is recorded. This passage also appears in his father’s transcription.",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "l45",
+    "parent": "lross",
+    "rect": [
+      3835,
+      1697,
+      495,
+      195
+    ],
+    "name": "Philip Sidney",
+    "text": "Philip Sidney\nBorn Sept. 14, 1873\nMarried Louise Shockley\nAug. 25, 1909. Lewisville, Ind.\nFarmer",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Louise Shockley"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "l53",
+      "l54"
+    ]
+  },
+  {
+    "id": "l53",
+    "parent": "l45",
+    "rect": [
+      3784,
+      1939,
+      459,
+      175
+    ],
+    "name": "Richard Shockley",
+    "text": "Richard Shockley\nBorn Oct. 11, 1910\nMarried Mary Evelyn Pope\nLewisville, Ind. Farmer",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Mary Evelyn Pope"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "l56"
+    ]
+  },
+  {
+    "id": "l56",
+    "parent": "l53",
+    "rect": [
+      3785,
+      2147,
+      286,
+      108
+    ],
+    "name": "Ruth Louise",
+    "text": "Ruth Louise\nBorn Feb. 26, 1938",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "l54",
+    "parent": "l45",
+    "rect": [
+      4315,
+      1953,
+      378,
+      189
+    ],
+    "name": "Lorena May",
+    "text": "Lorena May\nBorn Jan. 30, 1912\nTeacher in Mays High\nSchool, Mays, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "l46",
+    "parent": "lross",
+    "rect": [
+      4740,
+      1701,
+      431,
+      210
+    ],
+    "name": "Charles Augustus",
+    "text": "Charles Augustus\nBorn May 19, 1875\nMarried Lola Toms\nFeb. 10, 1909. Farmer\nCambridge City, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Lola Toms"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "l55"
+    ]
+  },
+  {
+    "id": "l55",
+    "parent": "l46",
+    "rect": [
+      4770,
+      1925,
+      440,
+      154
+    ],
+    "name": "Francis Jane",
+    "text": "Francis Jane\nBorn Apr. 27, 1910\nMarried Joseph Golliher",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Joseph Golliher"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "msamantha",
+    "parent": "joseph",
+    "rect": [
+      5468,
+      1240,
+      593,
+      214
+    ],
+    "name": "Samantha Orena",
+    "text": "Samantha Orena\nBorn Oct. 15, 1830. Won many prizes for\nbeautiful handwork. Married\nMatthew Hutchinson from Yorkshire,\nEng. Apr. 30, 1863. Brookville, Ind.\nDied Oct. 31, 1866.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Matthew Hutchinson"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "mson1",
+      "mnora"
+    ]
+  },
+  {
+    "id": "mson1",
+    "parent": "msamantha",
+    "rect": [
+      5328,
+      1489,
+      306,
+      78
+    ],
+    "name": "Son",
+    "text": "Son\nDied in infancy",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mnora",
+    "parent": "msamantha",
+    "rect": [
+      5693,
+      1475,
+      584,
+      142
+    ],
+    "name": "Nora",
+    "text": "Nora\nBorn June 14, 1866\nMarried Samuel A. Wood, Jan. 9, 1889\nCincinnati, O. Died Dec. 21, 1940",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Samuel A. Wood"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "mleona",
+      "mleroy",
+      "mgrace",
+      "malice"
+    ]
+  },
+  {
+    "id": "mleona",
+    "parent": "mnora",
+    "rect": [
+      5246,
+      1674,
+      327,
+      216
+    ],
+    "name": "Leona Priscilla",
+    "text": "Leona Priscilla\nBorn Oct. 12, 1889\nCincinnati\nTeacher Withrow\nHigh School",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mleroy",
+    "parent": "mnora",
+    "rect": [
+      5584,
+      1641,
+      368,
+      264
+    ],
+    "name": "Leroy Parker",
+    "text": "Leroy Parker\nBorn Apr. 19, 1891\nWorld War.\nReal Estate.\nMarried Mary Mayers[?]\nOct. 25, 1922\nTerrace Park, O.",
+    "note": "Mary’s surname may read Myers.",
+    "type": "entry",
+    "spouses": [
+      "Mary Mayers[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mgrace",
+    "parent": "mnora",
+    "rect": [
+      5974,
+      1635,
+      482,
+      317
+    ],
+    "name": "Grace Lorena",
+    "text": "Grace Lorena\nBorn Apr. 9, 1899\nMarried Gilbert Fox, June 1917\nGilbert died of “flu” in navy\nOct. 1917\nMarried Ralph Harlan\nDivorced\nMarried Everett R. Stevenson\nCincinnati",
+    "note": "The inscription resumes below James Leroy. The layout places James below Ralph Harlan and Grace Elaine below Everett R. Stevenson.",
+    "type": "entry",
+    "spouses": [
+      "Gilbert Fox",
+      "Ralph Harlan",
+      "Everett R. Stevenson"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "mgraceelaine",
+      "mjamesleroy"
+    ]
+  },
+  {
+    "id": "mgraceelaine",
+    "parent": "mgrace",
+    "rect": [
+      6080,
+      1960,
+      245,
+      51
+    ],
+    "name": "Grace Elaine",
+    "text": "Grace Elaine",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "mjamesleroy",
+    "parent": "mgrace",
+    "rect": [
+      6131,
+      1830,
+      211,
+      46
+    ],
+    "name": "James Leroy",
+    "text": "James Leroy",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "malice",
+    "parent": "mnora",
+    "rect": [
+      6480,
+      1640,
+      441,
+      230
+    ],
+    "name": "Alice",
+    "text": "Alice\nBorn Dec. 21, 1902\nMarried Dr. Ray Cheney\nDivorced\nExpert in Home Economics\nReading, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Dr. Ray Cheney"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mclarissa",
+    "parent": "joseph",
+    "rect": [
+      7092,
+      1258,
+      623,
+      165
+    ],
+    "name": "Clarissa Wardan",
+    "text": "Clarissa Wardan\nBorn Sept. 5, 1832\nMarried Eliphalet Allen Apr. 14, 1864\nBath, Ind.\nDied Nov. 11, 1884",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Eliphalet Allen"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "mson2",
+      "mmarthaelizabeth",
+      "mmarianna",
+      "mannetta",
+      "moliver",
+      "moakley"
+    ]
+  },
+  {
+    "id": "mson2",
+    "parent": "mclarissa",
+    "rect": [
+      6883,
+      1430,
+      251,
+      81
+    ],
+    "name": "Son",
+    "text": "Son\nDied in infancy",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mmarthaelizabeth",
+    "parent": "mclarissa",
+    "rect": [
+      7150,
+      1440,
+      381,
+      161
+    ],
+    "name": "Martha Elizabeth",
+    "text": "Martha Elizabeth\nBorn June 30, 1867\nMarried William Haag\nMarch 5, 1902\nLiberty, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "William Haag"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "mmildred"
+    ]
+  },
+  {
+    "id": "mmildred",
+    "parent": "mmarthaelizabeth",
+    "rect": [
+      7013,
+      1618,
+      550,
+      158
+    ],
+    "name": "Mildred Marie",
+    "text": "Mildred Marie\nBorn May 31, 1905\nMarried Clifford R.[?] McCormick\nMar. 18, 1926\nLiberty, Ind.",
+    "note": "The middle initial is indistinct.",
+    "type": "entry",
+    "spouses": [
+      "Clifford R.[?] McCormick"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "mmaxine",
+      "meugene"
+    ]
+  },
+  {
+    "id": "mmaxine",
+    "parent": "mmildred",
+    "rect": [
+      6957,
+      1790,
+      261,
+      80
+    ],
+    "name": "Maxine",
+    "text": "Maxine\nBorn Apr. 20, 1927",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "meugene",
+    "parent": "mmildred",
+    "rect": [
+      7318,
+      1789,
+      276,
+      98
+    ],
+    "name": "Eugene",
+    "text": "Eugene\nBorn July 15, 1928",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "mmarianna",
+    "parent": "mclarissa",
+    "rect": [
+      7598,
+      1454,
+      271,
+      134
+    ],
+    "name": "Marianna",
+    "text": "Marianna\nBorn Mar. 21, 1869\nLiberty, Ind.\nDied Dec. 21, 1937",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mannetta",
+    "parent": "mclarissa",
+    "rect": [
+      7922,
+      1455,
+      329,
+      152
+    ],
+    "name": "Annetta",
+    "text": "Annetta\nBorn Nov. 27, 1870\nMarried Monroe Ross\nDec. 24, 1891\nElwood, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Monroe Ross"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "mbessieclarissa",
+      "mearl",
+      "mmabel"
+    ]
+  },
+  {
+    "id": "mbessieclarissa",
+    "parent": "mannetta",
+    "rect": [
+      7635,
+      1618,
+      381,
+      254
+    ],
+    "name": "Bessie Clarissa",
+    "text": "Bessie Clarissa\nBorn Dec. 10, 1892\nMarried Howard Grass\nSept. 1922\nDivorced 1923\nMarried Rodney C. Foulke\nJune 3, 1939\nDied July 22, 1940",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Howard Grass",
+      "Rodney C. Foulke"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mearl",
+    "parent": "mannetta",
+    "rect": [
+      8010,
+      1621,
+      245,
+      106
+    ],
+    "name": "Earl Allen",
+    "text": "Earl Allen\nBorn Dec. 7, 1894\nDied Feb. 24, 1901",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mmabel",
+    "parent": "mannetta",
+    "rect": [
+      8230,
+      1623,
+      410,
+      167
+    ],
+    "name": "Mabel Marie",
+    "text": "Mabel Marie\nBorn Oct. 23, 1897\nElwood, Ind.\nMarried Rodney C. Foulke\nJune, 1941",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Rodney C. Foulke"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "moliver",
+    "parent": "mclarissa",
+    "rect": [
+      8317,
+      1441,
+      270,
+      98
+    ],
+    "name": "Oliver Sweazy",
+    "text": "Oliver Sweazy\nBorn May 26, 1873\nDied Nov. 18, 1928",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "moakley",
+    "parent": "mclarissa",
+    "rect": [
+      8631,
+      1449,
+      275,
+      120
+    ],
+    "name": "Oakley Harvey",
+    "text": "Oakley Harvey\nBorn May 26, 1873\nDied Aug. 16, 1926",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mcalista",
+    "parent": "joseph",
+    "rect": [
+      7953,
+      1259,
+      266,
+      115
+    ],
+    "name": "Calista",
+    "text": "Calista\nBorn July 21, 1834\nDied Aug. 30, 1834\nDallas, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "mabilene",
+    "parent": "joseph",
+    "rect": [
+      8308,
+      1259,
+      279,
+      122
+    ],
+    "name": "Abilene C.",
+    "text": "Abilene C.\nBorn Sept. 10, 1835\nDied July 21, 1837\nDallas, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "mminerva",
+    "parent": "joseph",
+    "rect": [
+      8638,
+      1268,
+      298,
+      131
+    ],
+    "name": "Minerva Jane",
+    "text": "Minerva Jane\nBorn May 2, 1838\nDied Feb. 7, 1839\nBrookville, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "mcineas",
+    "parent": "joseph",
+    "rect": [
+      9467,
+      1280,
+      450,
+      201
+    ],
+    "name": "Cineas",
+    "text": "Cineas\nBorn Mar. 1, 1840\nCooper. Civil War\nMarried Sue Greenwood, 1871\nPrinceton, Ind.\nDied Mar. 10, 1928",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Sue Greenwood"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "melizabeth",
+      "mjoseph",
+      "melias",
+      "mmartha",
+      "mfrank",
+      "mclyde",
+      "malicechild",
+      "mannalee"
+    ]
+  },
+  {
+    "id": "melizabeth",
+    "parent": "mcineas",
+    "rect": [
+      8955,
+      1480,
+      172,
+      121
+    ],
+    "name": "Elizabeth",
+    "text": "Elizabeth\nDied in\ninfancy",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mjoseph",
+    "parent": "mcineas",
+    "rect": [
+      9137,
+      1479,
+      227,
+      136
+    ],
+    "name": "Joseph",
+    "text": "Joseph\nMarried\nWife died\nPrinceton, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "melias",
+    "parent": "mcineas",
+    "rect": [
+      9369,
+      1485,
+      116,
+      101
+    ],
+    "name": "Elias",
+    "text": "Elias\nDied\na child",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mmartha",
+    "parent": "mcineas",
+    "rect": [
+      9496,
+      1490,
+      287,
+      114
+    ],
+    "name": "Martha",
+    "text": "Martha\nMarried R. P.[?] Farmer\nFindlay, O.",
+    "note": "The second initial is faint.",
+    "type": "entry",
+    "spouses": [
+      "R. P.[?] Farmer"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "mmarthababy"
+    ]
+  },
+  {
+    "id": "mmarthababy",
+    "parent": "mmartha",
+    "rect": [
+      9480,
+      1614,
+      226,
+      98
+    ],
+    "name": "Martha",
+    "text": "Martha\nDied in infancy",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mfrank",
+    "parent": "mcineas",
+    "rect": [
+      9788,
+      1505,
+      254,
+      126
+    ],
+    "name": "Frank",
+    "text": "Frank\nDied in\nyoung manhood",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mclyde",
+    "parent": "mcineas",
+    "rect": [
+      10106,
+      1520,
+      350,
+      113
+    ],
+    "name": "Clyde",
+    "text": "Clyde\nMarried Rose Pohl\nOklahoma",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Rose Pohl"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "mjamesfranklin",
+      "mjosephvernon",
+      "mleonard",
+      "mbessie",
+      "mlouis",
+      "mpauline"
+    ]
+  },
+  {
+    "id": "mjamesfranklin",
+    "parent": "mclyde",
+    "rect": [
+      9801,
+      1642,
+      303,
+      131
+    ],
+    "name": "James Franklin",
+    "text": "James Franklin\nMarried\nTheresa May Ward",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Theresa May Ward"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mjosephvernon",
+    "parent": "mclyde",
+    "rect": [
+      10117,
+      1657,
+      244,
+      60
+    ],
+    "name": "Joseph Vernon",
+    "text": "Joseph Vernon",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mleonard",
+    "parent": "mclyde",
+    "rect": [
+      10352,
+      1661,
+      376,
+      104
+    ],
+    "name": "Leonard",
+    "text": "Leonard\nMarried Marguerite —",
+    "note": "The surname is left blank.",
+    "type": "entry",
+    "spouses": [
+      "Marguerite"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "mjames"
+    ]
+  },
+  {
+    "id": "mjames",
+    "parent": "mleonard",
+    "rect": [
+      10417,
+      1771,
+      144,
+      68
+    ],
+    "name": "James",
+    "text": "James",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "mbessie",
+    "parent": "mclyde",
+    "rect": [
+      10728,
+      1650,
+      103,
+      50
+    ],
+    "name": "Bessie",
+    "text": "Bessie",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mlouis",
+    "parent": "mclyde",
+    "rect": [
+      10864,
+      1641,
+      107,
+      40
+    ],
+    "name": "Louis",
+    "text": "Louis",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mpauline",
+    "parent": "mclyde",
+    "rect": [
+      11026,
+      1636,
+      145,
+      47
+    ],
+    "name": "Pauline",
+    "text": "Pauline",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "malicechild",
+    "parent": "mcineas",
+    "rect": [
+      10718,
+      1502,
+      285,
+      75
+    ],
+    "name": "Alice",
+    "text": "Alice\nDied in childhood",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mannalee",
+    "parent": "mcineas",
+    "rect": [
+      11309,
+      1487,
+      336,
+      114
+    ],
+    "name": "Anna Lee",
+    "text": "Anna Lee\nMarried J.[?] D. Byrne\nPrinceton, Ind.",
+    "note": "The first initial partly overlaps the line above.",
+    "type": "entry",
+    "spouses": [
+      "J.[?] D. Byrne"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "mmarthahelen",
+      "mpaul",
+      "mpat"
+    ]
+  },
+  {
+    "id": "mmarthahelen",
+    "parent": "mannalee",
+    "rect": [
+      11296,
+      1607,
+      210,
+      56
+    ],
+    "name": "Martha Helen",
+    "text": "Martha Helen",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mpaul",
+    "parent": "mannalee",
+    "rect": [
+      11523,
+      1608,
+      107,
+      51
+    ],
+    "name": "Paul",
+    "text": "Paul",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mpat",
+    "parent": "mannalee",
+    "rect": [
+      11661,
+      1604,
+      91,
+      50
+    ],
+    "name": "Pat",
+    "text": "Pat",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "mpriscilla",
+    "parent": "joseph",
+    "rect": [
+      11949,
+      1274,
+      428,
+      222
+    ],
+    "name": "Priscilla",
+    "text": "Priscilla\nBorn July 28, 1843\nMarried Joseph F. Kennedy\nformerly of Carlisle, Eng.\nMar. 14, 1865\nCovington, Ky.\nDied Nov. 30, 1928",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Joseph F. Kennedy"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "mlorena",
+      "mnelson",
+      "mwillis"
+    ]
+  },
+  {
+    "id": "mlorena",
+    "parent": "mpriscilla",
+    "rect": [
+      11778,
+      1521,
+      307,
+      138
+    ],
+    "name": "Lorena",
+    "text": "Lorena\nBorn Jan. 30, 1866\nTaught in Covington\nschools 53 years",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mnelson",
+    "parent": "mpriscilla",
+    "rect": [
+      12106,
+      1519,
+      240,
+      105
+    ],
+    "name": "Nelson",
+    "text": "Nelson\nBorn May 7, 1867\nDied Oct. 10, 1869",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mwillis",
+    "parent": "mpriscilla",
+    "rect": [
+      12365,
+      1523,
+      365,
+      207
+    ],
+    "name": "Willis",
+    "text": "Willis\nBorn Mar. 24, 1869\nMarried Bessie Benson\nwho died in a few years\nMarried Louise Easter\nLouisville, Ky.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Bessie Benson",
+      "Louise Easter"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mmatilda",
+    "parent": "peter",
+    "rect": [
+      9308,
+      690,
+      425,
+      110
+    ],
+    "name": "Matilda",
+    "text": "Matilda\nMarried — Oakley\nNear Wilkes-Barre, Pa.",
+    "note": "The given name is left blank.",
+    "type": "entry",
+    "spouses": [
+      "— Oakley"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": []
+  },
+  {
+    "id": "mhannah",
+    "parent": "peter",
+    "rect": [
+      10741,
+      689,
+      388,
+      85
+    ],
+    "name": "Hannah",
+    "text": "Hannah\nMarried John Parton[?]",
+    "note": "The surname also resembles Partron.",
+    "type": "entry",
+    "spouses": [
+      "John Parton[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": [
+      "mjohnryman",
+      "mmaryshaver"
+    ]
+  },
+  {
+    "id": "mjohnryman",
+    "parent": "mhannah",
+    "rect": [
+      10617,
+      781,
+      267,
+      92
+    ],
+    "name": "John Ryman",
+    "text": "John Ryman\nMarried\nMadison, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "mmaryarbuckle"
+    ]
+  },
+  {
+    "id": "mmaryarbuckle",
+    "parent": "mjohnryman",
+    "rect": [
+      10623,
+      881,
+      236,
+      134
+    ],
+    "name": "Mary (?)",
+    "text": "Mary (?)\nMarried\nO. E. Arbuckle\nWaco, Texas",
+    "note": "The question mark is in the original.",
+    "type": "entry",
+    "spouses": [
+      "O. E. Arbuckle"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mmaryshaver",
+    "parent": "mhannah",
+    "rect": [
+      10996,
+      802,
+      360,
+      84
+    ],
+    "name": "Mary",
+    "text": "Mary\nMarried Joseph Shaver",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Joseph Shaver"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "mdaughter"
+    ]
+  },
+  {
+    "id": "mdaughter",
+    "parent": "mmaryshaver",
+    "rect": [
+      11012,
+      889,
+      269,
+      65
+    ],
+    "name": "Daughter",
+    "text": "Daughter living\nnear Dallas, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "mjacob",
+    "parent": "peter",
+    "rect": [
+      12444,
+      692,
+      595,
+      120
+    ],
+    "name": "Jacob",
+    "text": "Jacob\nMarried Matilda Bright\nYellow Bank near Brookville, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Matilda Bright"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": [
+      "manneliza",
+      "richard",
+      "jared",
+      "martha"
+    ]
+  },
+  {
+    "id": "manneliza",
+    "parent": "mjacob",
+    "rect": [
+      12247,
+      823,
+      395,
+      87
+    ],
+    "name": "Ann Eliza",
+    "text": "Ann Eliza\nMarried Nicholas V. Johnson",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Nicholas V. Johnson"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "mlillis"
+    ]
+  },
+  {
+    "id": "mlillis",
+    "parent": "manneliza",
+    "rect": [
+      12258,
+      916,
+      286,
+      96
+    ],
+    "name": "Lillis Louella",
+    "text": "Lillis Louella[?]\nMarried Jas. Duffy\nLos Angeles, Cal.",
+    "note": "The middle name may read Lonella.",
+    "type": "entry",
+    "spouses": [
+      "Jas. Duffy"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "mclaude"
+    ]
+  },
+  {
+    "id": "mclaude",
+    "parent": "mlillis",
+    "rect": [
+      12270,
+      1020,
+      245,
+      74
+    ],
+    "name": "Claude Johnson",
+    "text": "Claude Johnson\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "richard",
+    "parent": "mjacob",
+    "rect": [
+      13125,
+      827,
+      468,
+      76
+    ],
+    "name": "Richard",
+    "text": "Richard\nMarried Sara Ann Holloway",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Sara Ann Holloway"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "mviola",
+      "lillis",
+      "clifford",
+      "carrie",
+      "georgia",
+      "charles",
+      "bertha"
+    ]
+  },
+  {
+    "id": "mviola",
+    "parent": "richard",
+    "rect": [
+      12712,
+      923,
+      309,
+      103
+    ],
+    "name": "Viola",
+    "text": "Viola\nMarried James Fry\nBoth deceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "James Fry"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "lillis",
+    "parent": "richard",
+    "rect": [
+      13053,
+      925,
+      260,
+      74
+    ],
+    "name": "Lillis L.[?]",
+    "text": "Lillis L.[?]\nGlenwood, Ind.",
+    "note": "The middle initial is unclear.",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "clifford",
+    "parent": "richard",
+    "rect": [
+      13360,
+      917,
+      165,
+      74
+    ],
+    "name": "Clifford",
+    "text": "Clifford\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "carrie",
+    "parent": "richard",
+    "rect": [
+      13614,
+      910,
+      293,
+      80
+    ],
+    "name": "Carrie",
+    "text": "Carrie\nMarried Jarvis Ball",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Jarvis Ball"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "raymond",
+      "norman"
+    ]
+  },
+  {
+    "id": "raymond",
+    "parent": "carrie",
+    "rect": [
+      13545,
+      1001,
+      169,
+      69
+    ],
+    "name": "Raymond",
+    "text": "Raymond\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "norman",
+    "parent": "carrie",
+    "rect": [
+      13782,
+      1000,
+      157,
+      66
+    ],
+    "name": "Norman",
+    "text": "Norman\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "georgia",
+    "parent": "richard",
+    "rect": [
+      14001,
+      907,
+      238,
+      119
+    ],
+    "name": "Georgia",
+    "text": "Georgia\nMarried Andrew\nReddleberger[?]\nBoth deceased",
+    "note": "Andrew’s surname is uncertain.",
+    "type": "entry",
+    "spouses": [
+      "Andrew Reddleberger[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "charles",
+    "parent": "richard",
+    "rect": [
+      14366,
+      902,
+      276,
+      83
+    ],
+    "name": "Charles",
+    "text": "Charles\nMarried Mary Ellis\nDied Feb. 1941",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Mary Ellis"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "mary",
+      "elsie"
+    ]
+  },
+  {
+    "id": "mary",
+    "parent": "charles",
+    "rect": [
+      14259,
+      1011,
+      274,
+      61
+    ],
+    "name": "Mary",
+    "text": "Mary\nMarried Henry Kramer",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Henry Kramer"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "melvin"
+    ]
+  },
+  {
+    "id": "melvin",
+    "parent": "mary",
+    "rect": [
+      14318,
+      1084,
+      107,
+      35
+    ],
+    "name": "Melvin",
+    "text": "Melvin",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "elsie",
+    "parent": "charles",
+    "rect": [
+      14560,
+      1013,
+      265,
+      83
+    ],
+    "name": "Elsie",
+    "text": "Elsie\nMarried Alvin Clark\nRushville, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Alvin Clark"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "loren",
+      "lucile",
+      "evelyn",
+      "kenneth"
+    ]
+  },
+  {
+    "id": "loren",
+    "parent": "elsie",
+    "rect": [
+      14458,
+      1116,
+      92,
+      45
+    ],
+    "name": "Loren",
+    "text": "Loren",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "lucile",
+    "parent": "elsie",
+    "rect": [
+      14562,
+      1116,
+      96,
+      42
+    ],
+    "name": "Lucile",
+    "text": "Lucile",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "evelyn",
+    "parent": "elsie",
+    "rect": [
+      14669,
+      1116,
+      105,
+      44
+    ],
+    "name": "Evelyn",
+    "text": "Evelyn",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "kenneth",
+    "parent": "elsie",
+    "rect": [
+      14810,
+      1112,
+      125,
+      46
+    ],
+    "name": "Kenneth",
+    "text": "Kenneth",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "bertha",
+    "parent": "richard",
+    "rect": [
+      15006,
+      907,
+      314,
+      91
+    ],
+    "name": "Bertha",
+    "text": "Bertha\nMarried George Stockdale\nHarrisburg, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "George Stockdale"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "richardb"
+    ]
+  },
+  {
+    "id": "richardb",
+    "parent": "bertha",
+    "rect": [
+      15091,
+      1014,
+      140,
+      76
+    ],
+    "name": "Richard",
+    "text": "Richard\nMarried",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "norma",
+      "donna"
+    ]
+  },
+  {
+    "id": "norma",
+    "parent": "richardb",
+    "rect": [
+      15010,
+      1105,
+      110,
+      35
+    ],
+    "name": "Norma",
+    "text": "Norma",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "donna",
+    "parent": "richardb",
+    "rect": [
+      15193,
+      1115,
+      126,
+      37
+    ],
+    "name": "Donna",
+    "text": "Donna",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "jared",
+    "parent": "mjacob",
+    "rect": [
+      15768,
+      844,
+      332,
+      63
+    ],
+    "name": "Jared Courtland",
+    "text": "Jared Courtland\nMarried Belle Brook",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Belle Brook"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "earl",
+      "myrtle",
+      "willardc",
+      "ethel",
+      "glenn"
+    ]
+  },
+  {
+    "id": "earl",
+    "parent": "jared",
+    "rect": [
+      15416,
+      930,
+      286,
+      87
+    ],
+    "name": "George Earl",
+    "text": "George Earl\nMarried Eva Crecraft\nBoth deceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Eva Crecraft"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "myrtle",
+    "parent": "jared",
+    "rect": [
+      15736,
+      930,
+      141,
+      65
+    ],
+    "name": "Myrtle",
+    "text": "Myrtle\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "willardc",
+    "parent": "jared",
+    "rect": [
+      15925,
+      935,
+      349,
+      82
+    ],
+    "name": "Charles Willard",
+    "text": "Charles Willard\nMarried Laura Jenkins\nWest Alexandria, O.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Laura Jenkins"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "adopted"
+    ]
+  },
+  {
+    "id": "adopted",
+    "parent": "willardc",
+    "rect": [
+      15926,
+      1017,
+      290,
+      83
+    ],
+    "name": "Mrs. Robert Barnes",
+    "text": "Adopted daughter\nMrs. Robert Barnes\nEaton, O.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "ethel",
+    "parent": "jared",
+    "rect": [
+      16279,
+      928,
+      297,
+      112
+    ],
+    "name": "Ethel Marie",
+    "text": "Ethel Marie\nMarried George Koch\nConnersville, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "George Koch"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "eugene"
+    ]
+  },
+  {
+    "id": "eugene",
+    "parent": "ethel",
+    "rect": [
+      16319,
+      1046,
+      211,
+      52
+    ],
+    "name": "Eugene Earl",
+    "text": "Eugene Earl",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "glenn",
+    "parent": "jared",
+    "rect": [
+      16584,
+      933,
+      294,
+      102
+    ],
+    "name": "Glenn",
+    "text": "Glenn\nMarried Freda Keiser\nNear Richmond, Ind.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Freda Keiser"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "helen"
+    ]
+  },
+  {
+    "id": "helen",
+    "parent": "glenn",
+    "rect": [
+      16589,
+      1049,
+      269,
+      49
+    ],
+    "name": "Helen Anna-Belle",
+    "text": "Helen Anna-Belle",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "martha",
+    "parent": "mjacob",
+    "rect": [
+      16896,
+      849,
+      326,
+      123
+    ],
+    "name": "Martha Adeline",
+    "text": "Martha Adeline\nMarried Abram Chance\nNear Laurel, Ind.\nBoth deceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Abram Chance"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "willard",
+      "ray"
+    ]
+  },
+  {
+    "id": "willard",
+    "parent": "martha",
+    "rect": [
+      16886,
+      985,
+      119,
+      42
+    ],
+    "name": "Willard",
+    "text": "Willard",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "ray",
+    "parent": "martha",
+    "rect": [
+      17094,
+      981,
+      78,
+      46
+    ],
+    "name": "Ray",
+    "text": "Ray",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "abram",
+    "parent": "peter",
+    "rect": [
+      18034,
+      693,
+      333,
+      130
+    ],
+    "name": "Abram",
+    "text": "Abram\nBorn Aug. 21, 1817\nDied Dec. 17, 1893\nMarried Jemima Kunkle\nDallas, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Jemima Kunkle"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": [
+      "maryel",
+      "theodore",
+      "rpenn",
+      "rsarah",
+      "rjohn",
+      "rruth",
+      "rfrederick",
+      "abram2"
+    ]
+  },
+  {
+    "id": "maryel",
+    "parent": "abram",
+    "rect": [
+      17338,
+      844,
+      355,
+      93
+    ],
+    "name": "Mary Elizabeth",
+    "text": "Mary Elizabeth\nMarried Charles M. Maxwell\nNew York City",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Charles M. Maxwell"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "emma",
+      "abe",
+      "charlesm"
+    ]
+  },
+  {
+    "id": "emma",
+    "parent": "maryel",
+    "rect": [
+      17316,
+      965,
+      310,
+      62
+    ],
+    "name": "Emma",
+    "text": "Emma\nMarried Charles Bronner[?]",
+    "note": "The first letters of the surname are difficult to distinguish. Possibly Bronner or Brommer.",
+    "type": "entry",
+    "spouses": [
+      "Charles Bronner[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "gladys"
+    ]
+  },
+  {
+    "id": "gladys",
+    "parent": "emma",
+    "rect": [
+      17358,
+      1030,
+      112,
+      40
+    ],
+    "name": "Gladys",
+    "text": "Gladys",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "abe",
+    "parent": "maryel",
+    "rect": [
+      17634,
+      968,
+      273,
+      94
+    ],
+    "name": "Abe",
+    "text": "Abe\nMarried Annie —\nWestfield, N. J.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Annie"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "donald",
+      "abe2"
+    ]
+  },
+  {
+    "id": "donald",
+    "parent": "abe",
+    "rect": [
+      17620,
+      1070,
+      265,
+      61
+    ],
+    "name": "Donald Girard",
+    "text": "Donald Girard\nMarried Helma —",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Helma"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "dorothy",
+      "robert"
+    ]
+  },
+  {
+    "id": "dorothy",
+    "parent": "donald",
+    "rect": [
+      17561,
+      1146,
+      132,
+      64
+    ],
+    "name": "Dorothy",
+    "text": "Dorothy\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "robert",
+    "parent": "donald",
+    "rect": [
+      17723,
+      1146,
+      222,
+      56
+    ],
+    "name": "Robert Donald",
+    "text": "Robert Donald",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "abe2",
+    "parent": "abe",
+    "rect": [
+      17579,
+      1261,
+      318,
+      116
+    ],
+    "name": "Abe’s second marriage",
+    "text": "After Annie’s death,\nAbe married —\nPortland, Ore.",
+    "note": "",
+    "type": "marriage",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "charlesm",
+    "parent": "maryel",
+    "rect": [
+      17942,
+      972,
+      117,
+      42
+    ],
+    "name": "Charles",
+    "text": "Charles",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "theodore",
+    "parent": "abram",
+    "rect": [
+      18173,
+      856,
+      318,
+      94
+    ],
+    "name": "Theodore F.",
+    "text": "Theodore F.\nMarried Lida Barnes\nWilkes-Barre, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Lida Barnes"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "thaddeus",
+      "edward"
+    ]
+  },
+  {
+    "id": "thaddeus",
+    "parent": "theodore",
+    "rect": [
+      18106,
+      967,
+      155,
+      65
+    ],
+    "name": "Thaddeus",
+    "text": "Thaddeus\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "edward",
+    "parent": "theodore",
+    "rect": [
+      18301,
+      970,
+      253,
+      73
+    ],
+    "name": "Edward F.",
+    "text": "Edward F.\nWilkes-Barre, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rpenn",
+    "parent": "abram",
+    "rect": [
+      18610,
+      856,
+      480,
+      132
+    ],
+    "name": "Wm. Penn",
+    "text": "Wm. Penn\nBorn 1847\nMarried Charlotte —\nLeading lawyer in Wilkes-Barre",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Charlotte"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rrosalie",
+      "remily"
+    ]
+  },
+  {
+    "id": "rrosalie",
+    "parent": "rpenn",
+    "rect": [
+      18590,
+      993,
+      205,
+      86
+    ],
+    "name": "Rosalie",
+    "text": "Rosalie\nNun. Convent\nin France",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "remily",
+    "parent": "rpenn",
+    "rect": [
+      18826,
+      996,
+      350,
+      112
+    ],
+    "name": "Emily",
+    "text": "Emily\nMarried — Burlingham\nNew Jersey",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "— Burlingham"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rsarah",
+    "parent": "abram",
+    "rect": [
+      19140,
+      847,
+      222,
+      82
+    ],
+    "name": "Sarah Adelaide",
+    "text": "Sarah Adelaide\nDied young",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "rjohn",
+    "parent": "abram",
+    "rect": [
+      19420,
+      840,
+      310,
+      97
+    ],
+    "name": "John Jacob",
+    "text": "John Jacob\nMarried Mary Atwater\nDallas, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Mary Atwater"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "redith",
+      "redna",
+      "rjohn2"
+    ]
+  },
+  {
+    "id": "redith",
+    "parent": "rjohn",
+    "rect": [
+      19230,
+      952,
+      323,
+      95
+    ],
+    "name": "Edith L.",
+    "text": "Edith L.\nMarried Albert G. Stone\nIthaca, N. Y.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Albert G. Stone"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rnancy"
+    ]
+  },
+  {
+    "id": "rnancy",
+    "parent": "redith",
+    "rect": [
+      19300,
+      1060,
+      110,
+      38
+    ],
+    "name": "Nancy",
+    "text": "Nancy",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "redna",
+    "parent": "rjohn",
+    "rect": [
+      19557,
+      952,
+      361,
+      96
+    ],
+    "name": "Edna Marion",
+    "text": "Edna Marion\nMarried Lloyd Garrison Gage\nMontana",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Lloyd Garrison Gage"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rcornelia"
+    ]
+  },
+  {
+    "id": "rcornelia",
+    "parent": "redna",
+    "rect": [
+      19560,
+      1064,
+      301,
+      89
+    ],
+    "name": "Mary Cornelia",
+    "text": "Mary Cornelia\nMarried Pierre Purves\nChicago",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Pierre Purves"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rjohn2",
+    "parent": "rjohn",
+    "rect": [
+      19405,
+      1154,
+      417,
+      92
+    ],
+    "name": "John Jacob and Jessie Lynde",
+    "text": "After Mary’s death,\nJohn married Jessie Lynde",
+    "note": "",
+    "type": "marriage",
+    "spouses": [
+      "Jessie Lynde"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rlynde"
+    ]
+  },
+  {
+    "id": "rlynde",
+    "parent": "rjohn2",
+    "rect": [
+      19430,
+      1246,
+      320,
+      101
+    ],
+    "name": "Lynde Hunter",
+    "text": "Lynde Hunter\nMarried Mary Shupp\nBaltimore",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Mary Shupp"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rhunterjohn"
+    ]
+  },
+  {
+    "id": "rhunterjohn",
+    "parent": "rlynde",
+    "rect": [
+      19510,
+      1358,
+      100,
+      54
+    ],
+    "name": "John",
+    "text": "John",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rruth",
+    "parent": "abram",
+    "rect": [
+      19860,
+      841,
+      165,
+      84
+    ],
+    "name": "Ruth E.",
+    "text": "Ruth E.\nUnmarried\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "rfrederick",
+    "parent": "abram",
+    "rect": [
+      20080,
+      836,
+      168,
+      112
+    ],
+    "name": "Frederick S.",
+    "text": "Frederick S.\nMarried\nBoston\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "abram2",
+    "parent": "abram",
+    "rect": [
+      18071,
+      1269,
+      451,
+      95
+    ],
+    "name": "Abram’s second marriage",
+    "text": "After Jemima’s death,\nAbram married Margaret Cook",
+    "note": "",
+    "type": "marriage",
+    "spouses": [
+      "Margaret Cook"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": [
+      "leslie"
+    ]
+  },
+  {
+    "id": "leslie",
+    "parent": "abram2",
+    "rect": [
+      18163,
+      1373,
+      150,
+      78
+    ],
+    "name": "Leslie S.",
+    "text": "Leslie S.\nMarried",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "helenk"
+    ]
+  },
+  {
+    "id": "helenk",
+    "parent": "leslie",
+    "rect": [
+      18129,
+      1462,
+      277,
+      96
+    ],
+    "name": "Helen",
+    "text": "Helen\nMarried — King",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "— King"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rrichard",
+    "parent": "peter",
+    "rect": [
+      21926,
+      690,
+      374,
+      99
+    ],
+    "name": "Richard",
+    "text": "Richard\nMarried Maria Spencer\nRyman’s Pond, Pa.",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Maria Spencer"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 3,
+    "children": [
+      "rclay",
+      "rmarshall",
+      "rscott",
+      "rmarilla",
+      "rmarvin",
+      "rabram",
+      "relisha",
+      "raddie"
+    ]
+  },
+  {
+    "id": "rclay",
+    "parent": "rrichard",
+    "rect": [
+      20420,
+      798,
+      350,
+      69
+    ],
+    "name": "Clayton J.",
+    "text": "Clayton J.\nMarried Evelyn Hadsall",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Evelyn Hadsall"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rturpin",
+      "rharry",
+      "rrose",
+      "rclay2"
+    ]
+  },
+  {
+    "id": "rturpin",
+    "parent": "rclay",
+    "rect": [
+      20335,
+      874,
+      333,
+      100
+    ],
+    "name": "Edith",
+    "text": "Edith\nMarried Richard Turpin\nWashington, D. C.\nno children",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Richard Turpin"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rharry",
+    "parent": "rclay",
+    "rect": [
+      20672,
+      880,
+      154,
+      96
+    ],
+    "name": "Harry",
+    "text": "Harry\nMarried\nDied\nno children",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rrose",
+    "parent": "rclay",
+    "rect": [
+      20834,
+      873,
+      132,
+      98
+    ],
+    "name": "Rose",
+    "text": "Rose\nDied in\ninfancy",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rclay2",
+    "parent": "rclay",
+    "rect": [
+      20448,
+      976,
+      455,
+      80
+    ],
+    "name": "Clayton J. and Sarah Johnson",
+    "text": "After Evelyn’s death,\nClayton married Sarah Johnson",
+    "note": "",
+    "type": "marriage",
+    "spouses": [
+      "Sarah Johnson"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "relizabeth"
+    ]
+  },
+  {
+    "id": "relizabeth",
+    "parent": "rclay2",
+    "rect": [
+      20459,
+      1065,
+      351,
+      112
+    ],
+    "name": "Elizabeth",
+    "text": "Elizabeth\nMarried Carl H. Schoch\nDied soon after",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Carl H. Schoch"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rmarshall",
+    "parent": "rrichard",
+    "rect": [
+      21365,
+      798,
+      320,
+      70
+    ],
+    "name": "Marshall",
+    "text": "Marshall\nMarried Ruth White",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Ruth White"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rmarie",
+      "rasa",
+      "ralthea",
+      "rmarshmarilla",
+      "rpaul",
+      "rethel",
+      "rnellie",
+      "rfrancis"
+    ]
+  },
+  {
+    "id": "rmarie",
+    "parent": "rmarshall",
+    "rect": [
+      21016,
+      884,
+      323,
+      60
+    ],
+    "name": "Marie",
+    "text": "Marie\nMarried Bert Tompkins",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Bert Tompkins"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rraymond",
+      "rrobert"
+    ]
+  },
+  {
+    "id": "rraymond",
+    "parent": "rmarie",
+    "rect": [
+      21055,
+      957,
+      252,
+      35
+    ],
+    "name": "Raymond",
+    "text": "Raymond\nTwins",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "rrobert",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rrobert",
+    "parent": "rmarie",
+    "rect": [
+      21055,
+      992,
+      252,
+      34
+    ],
+    "name": "Robert",
+    "text": "Robert\nTwins",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "rraymond",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rasa",
+    "parent": "rmarshall",
+    "rect": [
+      21365,
+      886,
+      275,
+      62
+    ],
+    "name": "Asa",
+    "text": "Asa\nMarried Helen Smith",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Helen Smith"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rasarichard"
+    ]
+  },
+  {
+    "id": "rasarichard",
+    "parent": "rasa",
+    "rect": [
+      21416,
+      956,
+      134,
+      52
+    ],
+    "name": "Richard",
+    "text": "Richard",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "ralthea",
+    "parent": "rmarshall",
+    "rect": [
+      21672,
+      891,
+      316,
+      62
+    ],
+    "name": "Althea",
+    "text": "Althea\nMarried George Tompkins",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "George Tompkins"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rduane"
+    ]
+  },
+  {
+    "id": "rduane",
+    "parent": "ralthea",
+    "rect": [
+      21729,
+      965,
+      118,
+      39
+    ],
+    "name": "Duane",
+    "text": "Duane",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rmarshmarilla",
+    "parent": "rmarshall",
+    "rect": [
+      22005,
+      889,
+      116,
+      62
+    ],
+    "name": "Marilla",
+    "text": "Marilla\nMarried",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rpaul",
+    "parent": "rmarshall",
+    "rect": [
+      22127,
+      888,
+      78,
+      36
+    ],
+    "name": "Paul",
+    "text": "Paul",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rethel",
+    "parent": "rmarshall",
+    "rect": [
+      22217,
+      885,
+      100,
+      61
+    ],
+    "name": "Ethel",
+    "text": "Ethel\nMarried",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rnellie",
+    "parent": "rmarshall",
+    "rect": [
+      22324,
+      884,
+      108,
+      57
+    ],
+    "name": "Nellie",
+    "text": "Nellie\nMarried",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rfrancis",
+    "parent": "rmarshall",
+    "rect": [
+      22455,
+      882,
+      119,
+      39
+    ],
+    "name": "Francis",
+    "text": "Francis",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "rscott",
+    "parent": "rrichard",
+    "rect": [
+      22740,
+      804,
+      321,
+      65
+    ],
+    "name": "Scott",
+    "text": "Scott\nMarried Lizzie Pheonin[?]",
+    "note": "The ending of Lizzie’s surname is unclear. The writer may have meant Phoenix.",
+    "type": "entry",
+    "spouses": [
+      "Lizzie Pheonin[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rcharles",
+      "rdaisy"
+    ]
+  },
+  {
+    "id": "rcharles",
+    "parent": "rscott",
+    "rect": [
+      22583,
+      879,
+      285,
+      68
+    ],
+    "name": "Charles",
+    "text": "Charles\nMarried Edith Wagner",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Edith Wagner"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rridgeley",
+      "rleslie"
+    ]
+  },
+  {
+    "id": "rridgeley",
+    "parent": "rcharles",
+    "rect": [
+      22565,
+      957,
+      119,
+      64
+    ],
+    "name": "Ridgeley",
+    "text": "Ridgeley\nMarried",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rleslie",
+    "parent": "rcharles",
+    "rect": [
+      22734,
+      960,
+      120,
+      57
+    ],
+    "name": "Leslie",
+    "text": "Leslie\nMarried",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rdaisy",
+    "parent": "rscott",
+    "rect": [
+      22914,
+      882,
+      258,
+      61
+    ],
+    "name": "Daisy",
+    "text": "Daisy\nMarried Arthur Webb",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Arthur Webb"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rgebhart"
+    ]
+  },
+  {
+    "id": "rgebhart",
+    "parent": "rdaisy",
+    "rect": [
+      22925,
+      952,
+      237,
+      58
+    ],
+    "name": "Marie",
+    "text": "Marie\nMarried — Gebhart",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "— Gebhart"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rmarilla",
+    "parent": "rrichard",
+    "rect": [
+      23180,
+      795,
+      332,
+      82
+    ],
+    "name": "Marilla",
+    "text": "Twins\nMarilla\nMarried Lawrence Brown",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Lawrence Brown"
+    ],
+    "twin": "rmarvin",
+    "related": [],
+    "generation": 4,
+    "children": []
+  },
+  {
+    "id": "rmarvin",
+    "parent": "rrichard",
+    "rect": [
+      23544,
+      794,
+      269,
+      70
+    ],
+    "name": "Marvin",
+    "text": "Twins\nMarvin\nMarried Belle Phoenix",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Belle Phoenix"
+    ],
+    "twin": "rmarilla",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rdee",
+      "radabelle"
+    ]
+  },
+  {
+    "id": "rdee",
+    "parent": "rmarvin",
+    "rect": [
+      23210,
+      913,
+      267,
+      65
+    ],
+    "name": "Marvin Dee",
+    "text": "Twins\nMarvin Dee\nMarried Anna Hayes",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Anna Hayes"
+    ],
+    "twin": "radabelle",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rdeelawrence",
+      "rdeespaul",
+      "rdeecharles",
+      "rgerald"
+    ]
+  },
+  {
+    "id": "rdeelawrence",
+    "parent": "rdee",
+    "rect": [
+      23164,
+      988,
+      133,
+      39
+    ],
+    "name": "Lawrence",
+    "text": "Lawrence",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rdeespaul",
+    "parent": "rdee",
+    "rect": [
+      23304,
+      987,
+      70,
+      34
+    ],
+    "name": "Paul",
+    "text": "Paul",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rdeecharles",
+    "parent": "rdee",
+    "rect": [
+      23375,
+      984,
+      97,
+      35
+    ],
+    "name": "Charles",
+    "text": "Charles",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rgerald",
+    "parent": "rdee",
+    "rect": [
+      23474,
+      980,
+      84,
+      36
+    ],
+    "name": "Gerald",
+    "text": "Gerald",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "radabelle",
+    "parent": "rmarvin",
+    "rect": [
+      23550,
+      886,
+      310,
+      85
+    ],
+    "name": "Adabelle",
+    "text": "Twins\nAdabelle\nMarried Charles Newberry",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Charles Newberry"
+    ],
+    "twin": "rdee",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rnewgeorge",
+      "rralph"
+    ]
+  },
+  {
+    "id": "rnewgeorge",
+    "parent": "radabelle",
+    "rect": [
+      23618,
+      979,
+      104,
+      47
+    ],
+    "name": "George",
+    "text": "George",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rralph",
+    "parent": "radabelle",
+    "rect": [
+      23742,
+      973,
+      105,
+      42
+    ],
+    "name": "Ralph",
+    "text": "Ralph",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rabram",
+    "parent": "rrichard",
+    "rect": [
+      23873,
+      788,
+      223,
+      66
+    ],
+    "name": "Abram",
+    "text": "Abram\nMarried Liva[?] Case",
+    "note": "The first name may read Lira.",
+    "type": "entry",
+    "spouses": [
+      "Liva[?] Case"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rfink"
+    ]
+  },
+  {
+    "id": "rfink",
+    "parent": "rabram",
+    "rect": [
+      23866,
+      862,
+      233,
+      56
+    ],
+    "name": "Mary",
+    "text": "Mary\nMarried Ralph Fink",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Ralph Fink"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "ranita"
+    ]
+  },
+  {
+    "id": "ranita",
+    "parent": "rfink",
+    "rect": [
+      23889,
+      929,
+      150,
+      48
+    ],
+    "name": "Anita Jean",
+    "text": "Anita Jean",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "relisha",
+    "parent": "rrichard",
+    "rect": [
+      24187,
+      777,
+      267,
+      56
+    ],
+    "name": "Elisha",
+    "text": "Elisha\nMarried Anna Bunnell",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Anna Bunnell"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rpickett",
+      "rgeorge",
+      "rlawrence",
+      "rwilson"
+    ]
+  },
+  {
+    "id": "rpickett",
+    "parent": "relisha",
+    "rect": [
+      24100,
+      852,
+      211,
+      53
+    ],
+    "name": "Mary",
+    "text": "Mary\nMarried John Pickett",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "John Pickett"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rpickrobert"
+    ]
+  },
+  {
+    "id": "rpickrobert",
+    "parent": "rpickett",
+    "rect": [
+      24146,
+      908,
+      94,
+      39
+    ],
+    "name": "Robert",
+    "text": "Robert",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rgeorge",
+    "parent": "relisha",
+    "rect": [
+      24312,
+      858,
+      207,
+      56
+    ],
+    "name": "George",
+    "text": "George\nMarried Ethel Straley",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Ethel Straley"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "revelyn",
+      "rgeorgemarie",
+      "rdudley",
+      "resther"
+    ]
+  },
+  {
+    "id": "revelyn",
+    "parent": "rgeorge",
+    "rect": [
+      24024,
+      979,
+      220,
+      53
+    ],
+    "name": "Evelyn",
+    "text": "Evelyn\nMarried George Moore",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "George Moore"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rgeorgemarie",
+    "parent": "rgeorge",
+    "rect": [
+      24245,
+      970,
+      81,
+      31
+    ],
+    "name": "Marie",
+    "text": "Marie",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rdudley",
+    "parent": "rgeorge",
+    "rect": [
+      24360,
+      965,
+      92,
+      41
+    ],
+    "name": "Dudley",
+    "text": "Dudley",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "resther",
+    "parent": "rgeorge",
+    "rect": [
+      24486,
+      959,
+      79,
+      40
+    ],
+    "name": "Esther",
+    "text": "Esther",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rlawrence",
+    "parent": "relisha",
+    "rect": [
+      24583,
+      855,
+      138,
+      110
+    ],
+    "name": "Lawrence",
+    "text": "Lawrence\nMarried\nLives in\nWashington\nState",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rlawrichard"
+    ]
+  },
+  {
+    "id": "rlawrichard",
+    "parent": "rlawrence",
+    "rect": [
+      24594,
+      966,
+      105,
+      36
+    ],
+    "name": "Richard",
+    "text": "Richard",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rwilson",
+    "parent": "relisha",
+    "rect": [
+      24723,
+      858,
+      219,
+      58
+    ],
+    "name": "Wilson",
+    "text": "Wilson\nMarried Mary Isaacs",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Mary Isaacs"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rfloyd"
+    ]
+  },
+  {
+    "id": "rfloyd",
+    "parent": "rwilson",
+    "rect": [
+      24772,
+      920,
+      97,
+      47
+    ],
+    "name": "Floyd",
+    "text": "Floyd",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "raddie",
+    "parent": "rrichard",
+    "rect": [
+      25370,
+      792,
+      301,
+      57
+    ],
+    "name": "Addie",
+    "text": "Addie\nMarried Wm. F. Austin",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Wm. F. Austin"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 4,
+    "children": [
+      "rray",
+      "rolive",
+      "rarchie"
+    ]
+  },
+  {
+    "id": "rray",
+    "parent": "raddie",
+    "rect": [
+      24976,
+      864,
+      284,
+      64
+    ],
+    "name": "E. Ray",
+    "text": "E. Ray\nMarried Lola Mae Guire[?]",
+    "note": "The spacing of Mae Guire is uncertain. It may read Mac Guire.",
+    "type": "entry",
+    "spouses": [
+      "Lola Mae Guire[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "rraylawrence",
+      "rdorothy",
+      "rlaura",
+      "rwilma",
+      "rbetty",
+      "rwilliam"
+    ]
+  },
+  {
+    "id": "rraylawrence",
+    "parent": "rray",
+    "rect": [
+      24673,
+      1004,
+      138,
+      55
+    ],
+    "name": "Lawrence",
+    "text": "Lawrence\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rdorothy",
+    "parent": "rray",
+    "rect": [
+      24812,
+      1002,
+      220,
+      77
+    ],
+    "name": "Dorothy",
+    "text": "Dorothy\nMarried N. Woodlake[?]\nWashington, D. C.",
+    "note": "The spelling of the surname is uncertain.",
+    "type": "entry",
+    "spouses": [
+      "N. Woodlake[?]"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rlaura",
+    "parent": "rray",
+    "rect": [
+      25041,
+      1003,
+      132,
+      71
+    ],
+    "name": "Laura",
+    "text": "Laura\nWashington\nD. C.",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rwilma",
+    "parent": "rray",
+    "rect": [
+      25176,
+      1001,
+      100,
+      32
+    ],
+    "name": "Wilma",
+    "text": "Wilma",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rbetty",
+    "parent": "rray",
+    "rect": [
+      25277,
+      999,
+      70,
+      44
+    ],
+    "name": "Betty",
+    "text": "Betty",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rwilliam",
+    "parent": "rray",
+    "rect": [
+      25348,
+      1000,
+      105,
+      57
+    ],
+    "name": "William",
+    "text": "William\nDeceased",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "rolive",
+    "parent": "raddie",
+    "rect": [
+      25518,
+      870,
+      269,
+      64
+    ],
+    "name": "Olive",
+    "text": "Olive\nMarried Clyde Egelston",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Clyde Egelston"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": [
+      "radah",
+      "ralva"
+    ]
+  },
+  {
+    "id": "radah",
+    "parent": "rolive",
+    "rect": [
+      25450,
+      942,
+      248,
+      49
+    ],
+    "name": "Adah",
+    "text": "Adah\nMarried Clarence Besteder",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Clarence Besteder"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": []
+  },
+  {
+    "id": "ralva",
+    "parent": "rolive",
+    "rect": [
+      25702,
+      944,
+      252,
+      55
+    ],
+    "name": "Alva",
+    "text": "Alva\nMarried Helen Himmler",
+    "note": "",
+    "type": "entry",
+    "spouses": [
+      "Helen Himmler"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 6,
+    "children": [
+      "ralvarobert"
+    ]
+  },
+  {
+    "id": "ralvarobert",
+    "parent": "ralva",
+    "rect": [
+      25761,
+      1012,
+      90,
+      38
+    ],
+    "name": "Robert",
+    "text": "Robert",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [],
+    "generation": 7,
+    "children": []
+  },
+  {
+    "id": "rarchie",
+    "parent": "raddie",
+    "rect": [
+      25930,
+      865,
+      258,
+      55
+    ],
+    "name": "William Archie",
+    "text": "William Archie\nMarried Oce[?] Williams",
+    "note": "The given name looks like Oce.",
+    "type": "entry",
+    "spouses": [
+      "Oce[?] Williams"
+    ],
+    "twin": "",
+    "related": [],
+    "generation": 5,
+    "children": []
+  },
+  {
+    "id": "john",
+    "parent": "george",
+    "rect": [
+      14762,
+      510,
+      98,
+      53
+    ],
+    "name": "John",
+    "text": "John",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [
+      "nothing"
+    ],
+    "generation": 2,
+    "children": []
+  },
+  {
+    "id": "jacob",
+    "parent": "george",
+    "rect": [
+      14978,
+      518,
+      109,
+      56
+    ],
+    "name": "Jacob",
+    "text": "Jacob",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [
+      "nothing"
+    ],
+    "generation": 2,
+    "children": []
+  },
+  {
+    "id": "kate",
+    "parent": "george",
+    "rect": [
+      15214,
+      526,
+      108,
+      51
+    ],
+    "name": "Kate",
+    "text": "Kate",
+    "note": "",
+    "type": "entry",
+    "spouses": [],
+    "twin": "",
+    "related": [
+      "nothing"
+    ],
+    "generation": 2,
+    "children": []
+  }
+]

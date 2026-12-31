@@ -1,0 +1,655 @@
+﻿"ID","Entry","Type","Generation","Linked from","Linked from ID","Spouses in text","Child or marriage IDs","Twin ID","Other links","Transcription","Reading note","Scroll X","Scroll Y","Width","Height"
+"title","The Ryman Family","document","","","","","","","history george","The Ryman Family
+by Lorena Kennedy[?]
+Feb., 1942","The signature is faint, especially the first letter of the surname.","14502","70","972","130"
+"history","Family history","document","","","","","","","title george","The Ryman family in Europe, spelling the name Reimann, lived chiefly in Prussia. George Ryman, founder of the
+Ryman family in the United States, came from Warmbrunn[?], Liegnitz, province of Silesia, and settled in New Jersey, not
+far from Easton, Penna., about 1750. The family has been distinguished for faithfulness, Christian attitude[?], strong family
+attachments, success in their chosen walks in life. They have been prominent factors in the history of their home places. Many
+have been soldiers, lawyers, teachers. While the family began in the East, some went to the South, some to the Middle West,
+some to the far West.","The spelling of the Silesian town and the word after “Christian” are difficult to read.","13624","196","2088","222"
+"nothing","Note on three children","document","","","","","","","john jacob kate","Nothing known","The brace groups John, Jacob and Kate.","14894","579","241","35"
+"george","George Ryman","entry","1","","","Kate Motley","peter john jacob kate","","history title","George Ryman married Kate Motley","","14342","425","609","63"
+"peter","Peter","entry","2","George Ryman · Kate Motley","george","Mary Sweazy","l1 l29 l32 joseph mmatilda mhannah mjacob abram rrichard","","","Peter
+Born in New Jersey, 1776. Lawyer. Married Mary Sweazy who was
+born 1780, died 1854. She was daughter of Richard Sweazy. They
+lived near Hope, Warren Co., N. J. Moved to Dallas, Luzerne Co., Pa., 1814.
+He died May 17, 1838 – result of a fall.","","13668","496","1018","163"
+"l1","Peter","entry","3","Peter · Mary Sweazy","peter","Mary Sleet[?]","l2","","","Peter
+Married Mary Sleet[?]
+Died 1836 Shelbyville, Ind. Result of a fall.","Mary’s surname is faint. Sheet and Fleet are other possible readings.","1078","688","835","110"
+"l2","Elizabeth","entry","4","Peter · Mary Sleet[?]","l1","Lowry Lynn","l3 l4 l5","","","Elizabeth
+Married Lowry Lynn. Died in Indianapolis","","1110","798","835","82"
+"l3","Mary","entry","5","Elizabeth · Lowry Lynn","l2","John Logan","l6 l7 l8","","","Mary
+Married John Logan. Died in Indianapolis","","745","904","864","89"
+"l6","Anna","entry","6","Mary · John Logan","l3","Ellsworth Farris[?]","l9 l10","","","Anna
+Married Ellsworth Farris[?]","The first letter of Farris is faint.","396","1022","490","78"
+"l9","Robert","entry","7","Anna · Ellsworth Farris[?]","l6","Margaret","l11","","","Robert
+Married Margaret —
+Rochester, N. Y.","","180","1136","374","130"
+"l11","Ann Margaret","entry","8","Robert · Margaret","l9","","","","","Ann Margaret","","175","1280","303","71"
+"l10","Elizabeth","entry","7","Anna · Ellsworth Farris[?]","l6","Joseph Moore","l12","","","Elizabeth
+Married Joseph Moore
+Burbank, Calif.","","640","1131","394","116"
+"l12","Jo Anne","entry","8","Elizabeth · Joseph Moore","l10","","","","","Jo Anne","","699","1252","172","62"
+"l7","Mildred","entry","6","Mary · John Logan","l3","Harry W. Ellis","l13 l14","","","Mildred
+Married Harry W. Ellis
+Milwaukee","","1186","1014","423","108"
+"l13","Harriet","entry","7","Mildred · Harry W. Ellis","l7","Wm. Osgood","l15 l16","","","Harriet
+Married Wm. Osgood
+St. Louis","","1096","1143","391","87"
+"l15","Son","entry","8","Harriet · Wm. Osgood","l13","","","","","Son","","1112","1231","97","37"
+"l16","Daughter","entry","8","Harriet · Wm. Osgood","l13","","","","","Daughter","","1287","1231","203","43"
+"l14","Charlotte","entry","7","Mildred · Harry W. Ellis","l7","John O’Gorman","l17 l18","","","Charlotte
+Married John O’Gorman
+Birmingham, Mich.","","1524","1131","391","88"
+"l17","Son","entry","8","Charlotte · John O’Gorman","l14","","","","","Son","","1577","1220","80","33"
+"l18","Daughter","entry","8","Charlotte · John O’Gorman","l14","","","","","Daughter","","1720","1219","149","33"
+"l8","Flora","entry","6","Mary · John Logan","l3","Herbert Bass","l19 l20 l21 l22","","","Flora
+Married Herbert Bass
+Indianapolis, Los Angeles","","1640","1000","416","98"
+"l19","Lawrence","entry","7","Flora · Herbert Bass","l8","Mary Johnson","","","","Lawrence
+Married Mary Johnson
+Portland, Ore.","","1933","1099","330","88"
+"l20","Janet","entry","7","Flora · Herbert Bass","l8","Charles Penzel[?]","l23 l24","","","Janet
+Married Charles Penzel[?]
+Wilmington, Del.","The initial in Penzel is unclear.","2280","1084","304","87"
+"l23","Charles","entry","8","Janet · Charles Penzel[?]","l20","","","","","Charles","","2274","1171","120","42"
+"l24","John","entry","8","Janet · Charles Penzel[?]","l20","","","","","John","","2434","1171","97","56"
+"l21","Herbert","entry","7","Flora · Herbert Bass","l8","Irene Carter","l25 l26 l27","","","Herbert
+Married Irene Carter
+Manhattan Beach, Calif.","","2604","1072","386","89"
+"l25","Janet","entry","8","Herbert · Irene Carter","l21","","","","","Janet","","2607","1161","105","48"
+"l26","Herbert","entry","8","Herbert · Irene Carter","l21","","","","","Herbert","","2740","1161","128","35"
+"l27","Randall","entry","8","Herbert · Irene Carter","l21","","","","","Randall","","2880","1161","161","35"
+"l22","Randall","entry","7","Flora · Herbert Bass","l8","Dorothy Myers","l28","","","Randall
+Married Dorothy Myers
+Indianapolis","","3066","1071","392","93"
+"l28","Son","entry","8","Randall · Dorothy Myers","l22","","","","","Son","","3196","1165","90","36"
+"l4","Edward","entry","5","Elizabeth · Lowry Lynn","l2","","","","","Edward
+Died in Indianapolis","","1818","888","358","81"
+"l5","Rose","entry","5","Elizabeth · Lowry Lynn","l2","William Harvey","","","","Rose
+Married William Harvey
+Died in Greensburg Ind.","The short stroke above Rose sits just beyond the end of Elizabeth’s family line. The connection is inferred from its position.","2177","895","392","119"
+"l29","John","entry","3","Peter · Mary Sweazy","peter","Minerva","l30 l31","","","John
+Lawyer of distinction in Indiana
+Married Minerva —
+Lived in Lawrenceburg, Ind. Died 1856","","2693","686","693","126"
+"l30","John","entry","4","John · Minerva","l29","","","","","John","","2640","822","106","59"
+"l31","Addison","entry","4","John · Minerva","l29","","","","","Addison
+Very famous minstrel. Travelled
+almost all over the world. Even
+in Australia his coming was
+hailed with delight.","","2881","827","558","164"
+"l32","Eliza","entry","3","Peter · Mary Sweazy","peter","","","","","Eliza
+Never married","","3597","690","251","82"
+"joseph","Joseph Sweazy","entry","3","Peter · Mary Sweazy","peter","Elizabeth Wardan","l33 l34 l35 lross msamantha mclarissa mcalista mabilene mminerva mcineas mpriscilla","","","Joseph Sweazy
+Born 1800[?], Hope, N.J. Married Elizabeth Wardan, daughter of Nathaniel and Lana[?] Wardan, 1822.
+Dallas, Pa. First a lawyer, then a teacher. Constable, Overseer of the Poor, Postmaster, Dallas, Pa.
+Moved to Brookville, Ind. 1838. Elizabeth died July 26, 1866. Joseph was a teacher of unusual
+success. If not the first, among the first to have night school; he held one in his home for
+any who could not attend day school. Favorite subjects Mathematics and Astronomy.
+Compiled an arithmetic. Was in demand to address Teachers’ Meetings; for this purpose, he
+walked from Brookville, Ind. to Cincinnati. Died Feb. 9, 1868.
+Both were devout Christians – Methodists.","The last digit of the birth year and the given name of Elizabeth’s mother are difficult to read.","5158","685","1554","268"
+"l33","Gideon","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","","l36 l37","","","Gideon
+Born Mar. 26, 1823. Married
+Susan Greer, 1850.
+Cooper. Hotel proprietor. Cincinnati.
+Died June 13, 1892","","852","1292","660","180"
+"l36","Robert Fulton","entry","5","Gideon","l33","","","","","Robert Fulton —
+Lawyer. Cincinnati
+Deceased","","637","1486","421","143"
+"l37","James Leroy","entry","5","Gideon","l33","","","","","James Leroy
+Newspaper man
+Editor of “Breakfast Table[?]”
+Assistant on “Star” Cincinnati
+Deceased","The last word of the newspaper title is faint.","1098","1479","591","208"
+"l34","Elias Bowen","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","","","","","Elias Bowen[?]
+Born June 15, 1825. Cooper.
+Died of yellow fever, Oct., 1854
+Centerville, St. Mary’s parish,
+La.","The final letter in Bowen is faded.","1697","1271","469","208"
+"l35","Martha","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","Franklin Nevitt","l38","","","Martha
+Born Aug. 12, 1827
+Married Franklin Nevitt
+Lawrenceburg, Ind.
+June 17, 1847
+Died Feb. 7, 1849","","2196","1268","399","216"
+"l38","Martha","entry","5","Martha · Franklin Nevitt","l35","","","","","Martha
+Killed in infancy in
+run-away accident","","2233","1495","349","123"
+"lross","Alanson Ross","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","Caroline Payne / Martha Johnson / Jane Crawford","l41 l42 l43 l40 l44 l39 l45 l46","","","Alanson Ross
+Born Jan. 28, 1829. Married Caroline Payne
+Fayetteville, Ind., 1849. Had a son. Son and
+wife died 1850. Married Martha Johnson, New
+Albany, Ind. 1853 or 1854. Martha died 1855,
+leaving a son Elias who died 1876
+Married Jane Crawford, whose people came
+from New Jersey, Cedar Grove, Ind. Mar. 1860.
+Cabinet maker. In Civil War. Gardener.
+Died June 25, 1902.","","2736","1267","838","394"
+"l41","John Crawford","entry","5","Alanson Ross · Caroline Payne, Martha Johnson, Jane Crawford","lross","Carrie Reed","","","","John Crawford
+Born, 1861
+Married Carrie Reed
+Dallas[?], Pa.[?]
+Died 1922","The place below Carrie Reed is faded.","1563","1704","352","199"
+"l42","George","entry","5","Alanson Ross · Caroline Payne, Martha Johnson, Jane Crawford","lross","Stella Young","l47 l48 l49","","","George
+Born 1867
+Married Stella Young
+Brookville, Ind.","","1967","1689","345","157"
+"l47","Son","entry","6","George · Stella Young","l42","","","","","Son
+Died in infancy","","1772","1903","271","76"
+"l48","Elsie May","entry","6","George · Stella Young","l42","","","","","Elsie May","","2051","1859","169","64"
+"l49","Mary Louise","entry","6","George · Stella Young","l42","","","","","Mary Louise","","2265","1875","195","62"
+"l43","Caroline","entry","5","Alanson Ross · Caroline Payne, Martha Johnson, Jane Crawford","lross","Wilbur Stant[?]","l50","","","Caroline
+Born 1869
+Married Wilbur Stant[?]
+Rushville, Ind.","The first two letters in Stant run together.","2551","1694","371","171"
+"l50","Ralph","entry","6","Caroline · Wilbur Stant[?]","l43","","","","","Ralph
+Died 1928
+Automobile accident","","2549","1882","362","139"
+"l40","Elias","entry","5","Alanson Ross · Caroline Payne, Martha Johnson, Jane Crawford","lross","","","","","leaving a son Elias who died 1876","Mentioned in Alanson Ross’s account of his marriage to Martha Johnson. This passage also appears in his father’s transcription.","2910","1447","491","39"
+"l44","Wilbur","entry","5","Alanson Ross · Caroline Payne, Martha Johnson, Jane Crawford","lross","Mary Elizabeth Powers","l51 l52","","","Wilbur
+Born Aug. 1871
+Married Mary Elizabeth Powers
+June, 1905. Muncie, Ind.
+Spanish American War
+World War. Judge Advocate. Major.
+Teacher, lawyer.
+Died May, 1928","","3037","1695","622","325"
+"l51","Wilbur Walling","entry","6","Wilbur · Mary Elizabeth Powers","l44","","","","","Wilbur Walling
+Born Dec. 31, 1908","","2857","2061","339","106"
+"l52","Mary Elizabeth","entry","6","Wilbur · Mary Elizabeth Powers","l44","Wm. Fred McAllister[?], Jr.","","","","Mary Elizabeth
+Born July 9, 1911
+Married Wm. Fred McAllister[?], Jr.
+Nov. 15, 1941
+Wyoming, Ohio","The middle letters of McAllister are hard to distinguish.","3201","2023","566","259"
+"l39","Son of Caroline Payne","entry","5","Alanson Ross · Caroline Payne, Martha Johnson, Jane Crawford","lross","","","","","Had a son. Son and
+wife died 1850.","Mentioned in Alanson Ross’s account of his marriage to Caroline Payne. No given name is recorded. This passage also appears in his father’s transcription.","3165","1344","386","35"
+"l45","Philip Sidney","entry","5","Alanson Ross · Caroline Payne, Martha Johnson, Jane Crawford","lross","Louise Shockley","l53 l54","","","Philip Sidney
+Born Sept. 14, 1873
+Married Louise Shockley
+Aug. 25, 1909. Lewisville, Ind.
+Farmer","","3835","1697","495","195"
+"l53","Richard Shockley","entry","6","Philip Sidney · Louise Shockley","l45","Mary Evelyn Pope","l56","","","Richard Shockley
+Born Oct. 11, 1910
+Married Mary Evelyn Pope
+Lewisville, Ind. Farmer","","3784","1939","459","175"
+"l56","Ruth Louise","entry","7","Richard Shockley · Mary Evelyn Pope","l53","","","","","Ruth Louise
+Born Feb. 26, 1938","","3785","2147","286","108"
+"l54","Lorena May","entry","6","Philip Sidney · Louise Shockley","l45","","","","","Lorena May
+Born Jan. 30, 1912
+Teacher in Mays High
+School, Mays, Ind.","","4315","1953","378","189"
+"l46","Charles Augustus","entry","5","Alanson Ross · Caroline Payne, Martha Johnson, Jane Crawford","lross","Lola Toms","l55","","","Charles Augustus
+Born May 19, 1875
+Married Lola Toms
+Feb. 10, 1909. Farmer
+Cambridge City, Ind.","","4740","1701","431","210"
+"l55","Francis Jane","entry","6","Charles Augustus · Lola Toms","l46","Joseph Golliher","","","","Francis Jane
+Born Apr. 27, 1910
+Married Joseph Golliher","","4770","1925","440","154"
+"msamantha","Samantha Orena","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","Matthew Hutchinson","mson1 mnora","","","Samantha Orena
+Born Oct. 15, 1830. Won many prizes for
+beautiful handwork. Married
+Matthew Hutchinson from Yorkshire,
+Eng. Apr. 30, 1863. Brookville, Ind.
+Died Oct. 31, 1866.","","5468","1240","593","214"
+"mson1","Son","entry","5","Samantha Orena · Matthew Hutchinson","msamantha","","","","","Son
+Died in infancy","","5328","1489","306","78"
+"mnora","Nora","entry","5","Samantha Orena · Matthew Hutchinson","msamantha","Samuel A. Wood","mleona mleroy mgrace malice","","","Nora
+Born June 14, 1866
+Married Samuel A. Wood, Jan. 9, 1889
+Cincinnati, O. Died Dec. 21, 1940","","5693","1475","584","142"
+"mleona","Leona Priscilla","entry","6","Nora · Samuel A. Wood","mnora","","","","","Leona Priscilla
+Born Oct. 12, 1889
+Cincinnati
+Teacher Withrow
+High School","","5246","1674","327","216"
+"mleroy","Leroy Parker","entry","6","Nora · Samuel A. Wood","mnora","Mary Mayers[?]","","","","Leroy Parker
+Born Apr. 19, 1891
+World War.
+Real Estate.
+Married Mary Mayers[?]
+Oct. 25, 1922
+Terrace Park, O.","Mary’s surname may read Myers.","5584","1641","368","264"
+"mgrace","Grace Lorena","entry","6","Nora · Samuel A. Wood","mnora","Gilbert Fox / Ralph Harlan / Everett R. Stevenson","mgraceelaine mjamesleroy","","","Grace Lorena
+Born Apr. 9, 1899
+Married Gilbert Fox, June 1917
+Gilbert died of “flu” in navy
+Oct. 1917
+Married Ralph Harlan
+Divorced
+Married Everett R. Stevenson
+Cincinnati","The inscription resumes below James Leroy. The layout places James below Ralph Harlan and Grace Elaine below Everett R. Stevenson.","5974","1635","482","317"
+"mgraceelaine","Grace Elaine","entry","7","Grace Lorena · Gilbert Fox, Ralph Harlan, Everett R. Stevenson","mgrace","","","","","Grace Elaine","","6080","1960","245","51"
+"mjamesleroy","James Leroy","entry","7","Grace Lorena · Gilbert Fox, Ralph Harlan, Everett R. Stevenson","mgrace","","","","","James Leroy","","6131","1830","211","46"
+"malice","Alice","entry","6","Nora · Samuel A. Wood","mnora","Dr. Ray Cheney","","","","Alice
+Born Dec. 21, 1902
+Married Dr. Ray Cheney
+Divorced
+Expert in Home Economics
+Reading, Pa.","","6480","1640","441","230"
+"mclarissa","Clarissa Wardan","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","Eliphalet Allen","mson2 mmarthaelizabeth mmarianna mannetta moliver moakley","","","Clarissa Wardan
+Born Sept. 5, 1832
+Married Eliphalet Allen Apr. 14, 1864
+Bath, Ind.
+Died Nov. 11, 1884","","7092","1258","623","165"
+"mson2","Son","entry","5","Clarissa Wardan · Eliphalet Allen","mclarissa","","","","","Son
+Died in infancy","","6883","1430","251","81"
+"mmarthaelizabeth","Martha Elizabeth","entry","5","Clarissa Wardan · Eliphalet Allen","mclarissa","William Haag","mmildred","","","Martha Elizabeth
+Born June 30, 1867
+Married William Haag
+March 5, 1902
+Liberty, Ind.","","7150","1440","381","161"
+"mmildred","Mildred Marie","entry","6","Martha Elizabeth · William Haag","mmarthaelizabeth","Clifford R.[?] McCormick","mmaxine meugene","","","Mildred Marie
+Born May 31, 1905
+Married Clifford R.[?] McCormick
+Mar. 18, 1926
+Liberty, Ind.","The middle initial is indistinct.","7013","1618","550","158"
+"mmaxine","Maxine","entry","7","Mildred Marie · Clifford R.[?] McCormick","mmildred","","","","","Maxine
+Born Apr. 20, 1927","","6957","1790","261","80"
+"meugene","Eugene","entry","7","Mildred Marie · Clifford R.[?] McCormick","mmildred","","","","","Eugene
+Born July 15, 1928","","7318","1789","276","98"
+"mmarianna","Marianna","entry","5","Clarissa Wardan · Eliphalet Allen","mclarissa","","","","","Marianna
+Born Mar. 21, 1869
+Liberty, Ind.
+Died Dec. 21, 1937","","7598","1454","271","134"
+"mannetta","Annetta","entry","5","Clarissa Wardan · Eliphalet Allen","mclarissa","Monroe Ross","mbessieclarissa mearl mmabel","","","Annetta
+Born Nov. 27, 1870
+Married Monroe Ross
+Dec. 24, 1891
+Elwood, Ind.","","7922","1455","329","152"
+"mbessieclarissa","Bessie Clarissa","entry","6","Annetta · Monroe Ross","mannetta","Howard Grass / Rodney C. Foulke","","","","Bessie Clarissa
+Born Dec. 10, 1892
+Married Howard Grass
+Sept. 1922
+Divorced 1923
+Married Rodney C. Foulke
+June 3, 1939
+Died July 22, 1940","","7635","1618","381","254"
+"mearl","Earl Allen","entry","6","Annetta · Monroe Ross","mannetta","","","","","Earl Allen
+Born Dec. 7, 1894
+Died Feb. 24, 1901","","8010","1621","245","106"
+"mmabel","Mabel Marie","entry","6","Annetta · Monroe Ross","mannetta","Rodney C. Foulke","","","","Mabel Marie
+Born Oct. 23, 1897
+Elwood, Ind.
+Married Rodney C. Foulke
+June, 1941","","8230","1623","410","167"
+"moliver","Oliver Sweazy","entry","5","Clarissa Wardan · Eliphalet Allen","mclarissa","","","","","Oliver Sweazy
+Born May 26, 1873
+Died Nov. 18, 1928","","8317","1441","270","98"
+"moakley","Oakley Harvey","entry","5","Clarissa Wardan · Eliphalet Allen","mclarissa","","","","","Oakley Harvey
+Born May 26, 1873
+Died Aug. 16, 1926","","8631","1449","275","120"
+"mcalista","Calista","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","","","","","Calista
+Born July 21, 1834
+Died Aug. 30, 1834
+Dallas, Pa.","","7953","1259","266","115"
+"mabilene","Abilene C.","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","","","","","Abilene C.
+Born Sept. 10, 1835
+Died July 21, 1837
+Dallas, Pa.","","8308","1259","279","122"
+"mminerva","Minerva Jane","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","","","","","Minerva Jane
+Born May 2, 1838
+Died Feb. 7, 1839
+Brookville, Ind.","","8638","1268","298","131"
+"mcineas","Cineas","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","Sue Greenwood","melizabeth mjoseph melias mmartha mfrank mclyde malicechild mannalee","","","Cineas
+Born Mar. 1, 1840
+Cooper. Civil War
+Married Sue Greenwood, 1871
+Princeton, Ind.
+Died Mar. 10, 1928","","9467","1280","450","201"
+"melizabeth","Elizabeth","entry","5","Cineas · Sue Greenwood","mcineas","","","","","Elizabeth
+Died in
+infancy","","8955","1480","172","121"
+"mjoseph","Joseph","entry","5","Cineas · Sue Greenwood","mcineas","","","","","Joseph
+Married
+Wife died
+Princeton, Ind.","","9137","1479","227","136"
+"melias","Elias","entry","5","Cineas · Sue Greenwood","mcineas","","","","","Elias
+Died
+a child","","9369","1485","116","101"
+"mmartha","Martha","entry","5","Cineas · Sue Greenwood","mcineas","R. P.[?] Farmer","mmarthababy","","","Martha
+Married R. P.[?] Farmer
+Findlay, O.","The second initial is faint.","9496","1490","287","114"
+"mmarthababy","Martha","entry","6","Martha · R. P.[?] Farmer","mmartha","","","","","Martha
+Died in infancy","","9480","1614","226","98"
+"mfrank","Frank","entry","5","Cineas · Sue Greenwood","mcineas","","","","","Frank
+Died in
+young manhood","","9788","1505","254","126"
+"mclyde","Clyde","entry","5","Cineas · Sue Greenwood","mcineas","Rose Pohl","mjamesfranklin mjosephvernon mleonard mbessie mlouis mpauline","","","Clyde
+Married Rose Pohl
+Oklahoma","","10106","1520","350","113"
+"mjamesfranklin","James Franklin","entry","6","Clyde · Rose Pohl","mclyde","Theresa May Ward","","","","James Franklin
+Married
+Theresa May Ward","","9801","1642","303","131"
+"mjosephvernon","Joseph Vernon","entry","6","Clyde · Rose Pohl","mclyde","","","","","Joseph Vernon","","10117","1657","244","60"
+"mleonard","Leonard","entry","6","Clyde · Rose Pohl","mclyde","Marguerite","mjames","","","Leonard
+Married Marguerite —","The surname is left blank.","10352","1661","376","104"
+"mjames","James","entry","7","Leonard · Marguerite","mleonard","","","","","James","","10417","1771","144","68"
+"mbessie","Bessie","entry","6","Clyde · Rose Pohl","mclyde","","","","","Bessie","","10728","1650","103","50"
+"mlouis","Louis","entry","6","Clyde · Rose Pohl","mclyde","","","","","Louis","","10864","1641","107","40"
+"mpauline","Pauline","entry","6","Clyde · Rose Pohl","mclyde","","","","","Pauline","","11026","1636","145","47"
+"malicechild","Alice","entry","5","Cineas · Sue Greenwood","mcineas","","","","","Alice
+Died in childhood","","10718","1502","285","75"
+"mannalee","Anna Lee","entry","5","Cineas · Sue Greenwood","mcineas","J.[?] D. Byrne","mmarthahelen mpaul mpat","","","Anna Lee
+Married J.[?] D. Byrne
+Princeton, Ind.","The first initial partly overlaps the line above.","11309","1487","336","114"
+"mmarthahelen","Martha Helen","entry","6","Anna Lee · J.[?] D. Byrne","mannalee","","","","","Martha Helen","","11296","1607","210","56"
+"mpaul","Paul","entry","6","Anna Lee · J.[?] D. Byrne","mannalee","","","","","Paul","","11523","1608","107","51"
+"mpat","Pat","entry","6","Anna Lee · J.[?] D. Byrne","mannalee","","","","","Pat","","11661","1604","91","50"
+"mpriscilla","Priscilla","entry","4","Joseph Sweazy · Elizabeth Wardan","joseph","Joseph F. Kennedy","mlorena mnelson mwillis","","","Priscilla
+Born July 28, 1843
+Married Joseph F. Kennedy
+formerly of Carlisle, Eng.
+Mar. 14, 1865
+Covington, Ky.
+Died Nov. 30, 1928","","11949","1274","428","222"
+"mlorena","Lorena","entry","5","Priscilla · Joseph F. Kennedy","mpriscilla","","","","","Lorena
+Born Jan. 30, 1866
+Taught in Covington
+schools 53 years","","11778","1521","307","138"
+"mnelson","Nelson","entry","5","Priscilla · Joseph F. Kennedy","mpriscilla","","","","","Nelson
+Born May 7, 1867
+Died Oct. 10, 1869","","12106","1519","240","105"
+"mwillis","Willis","entry","5","Priscilla · Joseph F. Kennedy","mpriscilla","Bessie Benson / Louise Easter","","","","Willis
+Born Mar. 24, 1869
+Married Bessie Benson
+who died in a few years
+Married Louise Easter
+Louisville, Ky.","","12365","1523","365","207"
+"mmatilda","Matilda","entry","3","Peter · Mary Sweazy","peter","— Oakley","","","","Matilda
+Married — Oakley
+Near Wilkes-Barre, Pa.","The given name is left blank.","9308","690","425","110"
+"mhannah","Hannah","entry","3","Peter · Mary Sweazy","peter","John Parton[?]","mjohnryman mmaryshaver","","","Hannah
+Married John Parton[?]","The surname also resembles Partron.","10741","689","388","85"
+"mjohnryman","John Ryman","entry","4","Hannah · John Parton[?]","mhannah","","mmaryarbuckle","","","John Ryman
+Married
+Madison, Ind.","","10617","781","267","92"
+"mmaryarbuckle","Mary (?)","entry","5","John Ryman","mjohnryman","O. E. Arbuckle","","","","Mary (?)
+Married
+O. E. Arbuckle
+Waco, Texas","The question mark is in the original.","10623","881","236","134"
+"mmaryshaver","Mary","entry","4","Hannah · John Parton[?]","mhannah","Joseph Shaver","mdaughter","","","Mary
+Married Joseph Shaver","","10996","802","360","84"
+"mdaughter","Daughter","entry","5","Mary · Joseph Shaver","mmaryshaver","","","","","Daughter living
+near Dallas, Pa.","","11012","889","269","65"
+"mjacob","Jacob","entry","3","Peter · Mary Sweazy","peter","Matilda Bright","manneliza richard jared martha","","","Jacob
+Married Matilda Bright
+Yellow Bank near Brookville, Ind.","","12444","692","595","120"
+"manneliza","Ann Eliza","entry","4","Jacob · Matilda Bright","mjacob","Nicholas V. Johnson","mlillis","","","Ann Eliza
+Married Nicholas V. Johnson","","12247","823","395","87"
+"mlillis","Lillis Louella","entry","5","Ann Eliza · Nicholas V. Johnson","manneliza","Jas. Duffy","mclaude","","","Lillis Louella[?]
+Married Jas. Duffy
+Los Angeles, Cal.","The middle name may read Lonella.","12258","916","286","96"
+"mclaude","Claude Johnson","entry","6","Lillis Louella · Jas. Duffy","mlillis","","","","","Claude Johnson
+Deceased","","12270","1020","245","74"
+"richard","Richard","entry","4","Jacob · Matilda Bright","mjacob","Sara Ann Holloway","mviola lillis clifford carrie georgia charles bertha","","","Richard
+Married Sara Ann Holloway","","13125","827","468","76"
+"mviola","Viola","entry","5","Richard · Sara Ann Holloway","richard","James Fry","","","","Viola
+Married James Fry
+Both deceased","","12712","923","309","103"
+"lillis","Lillis L.[?]","entry","5","Richard · Sara Ann Holloway","richard","","","","","Lillis L.[?]
+Glenwood, Ind.","The middle initial is unclear.","13053","925","260","74"
+"clifford","Clifford","entry","5","Richard · Sara Ann Holloway","richard","","","","","Clifford
+Deceased","","13360","917","165","74"
+"carrie","Carrie","entry","5","Richard · Sara Ann Holloway","richard","Jarvis Ball","raymond norman","","","Carrie
+Married Jarvis Ball","","13614","910","293","80"
+"raymond","Raymond","entry","6","Carrie · Jarvis Ball","carrie","","","","","Raymond
+Deceased","","13545","1001","169","69"
+"norman","Norman","entry","6","Carrie · Jarvis Ball","carrie","","","","","Norman
+Deceased","","13782","1000","157","66"
+"georgia","Georgia","entry","5","Richard · Sara Ann Holloway","richard","Andrew Reddleberger[?]","","","","Georgia
+Married Andrew
+Reddleberger[?]
+Both deceased","Andrew’s surname is uncertain.","14001","907","238","119"
+"charles","Charles","entry","5","Richard · Sara Ann Holloway","richard","Mary Ellis","mary elsie","","","Charles
+Married Mary Ellis
+Died Feb. 1941","","14366","902","276","83"
+"mary","Mary","entry","6","Charles · Mary Ellis","charles","Henry Kramer","melvin","","","Mary
+Married Henry Kramer","","14259","1011","274","61"
+"melvin","Melvin","entry","7","Mary · Henry Kramer","mary","","","","","Melvin","","14318","1084","107","35"
+"elsie","Elsie","entry","6","Charles · Mary Ellis","charles","Alvin Clark","loren lucile evelyn kenneth","","","Elsie
+Married Alvin Clark
+Rushville, Ind.","","14560","1013","265","83"
+"loren","Loren","entry","7","Elsie · Alvin Clark","elsie","","","","","Loren","","14458","1116","92","45"
+"lucile","Lucile","entry","7","Elsie · Alvin Clark","elsie","","","","","Lucile","","14562","1116","96","42"
+"evelyn","Evelyn","entry","7","Elsie · Alvin Clark","elsie","","","","","Evelyn","","14669","1116","105","44"
+"kenneth","Kenneth","entry","7","Elsie · Alvin Clark","elsie","","","","","Kenneth","","14810","1112","125","46"
+"bertha","Bertha","entry","5","Richard · Sara Ann Holloway","richard","George Stockdale","richardb","","","Bertha
+Married George Stockdale
+Harrisburg, Ind.","","15006","907","314","91"
+"richardb","Richard","entry","6","Bertha · George Stockdale","bertha","","norma donna","","","Richard
+Married","","15091","1014","140","76"
+"norma","Norma","entry","7","Richard","richardb","","","","","Norma","","15010","1105","110","35"
+"donna","Donna","entry","7","Richard","richardb","","","","","Donna","","15193","1115","126","37"
+"jared","Jared Courtland","entry","4","Jacob · Matilda Bright","mjacob","Belle Brook","earl myrtle willardc ethel glenn","","","Jared Courtland
+Married Belle Brook","","15768","844","332","63"
+"earl","George Earl","entry","5","Jared Courtland · Belle Brook","jared","Eva Crecraft","","","","George Earl
+Married Eva Crecraft
+Both deceased","","15416","930","286","87"
+"myrtle","Myrtle","entry","5","Jared Courtland · Belle Brook","jared","","","","","Myrtle
+Deceased","","15736","930","141","65"
+"willardc","Charles Willard","entry","5","Jared Courtland · Belle Brook","jared","Laura Jenkins","adopted","","","Charles Willard
+Married Laura Jenkins
+West Alexandria, O.","","15925","935","349","82"
+"adopted","Mrs. Robert Barnes","entry","6","Charles Willard · Laura Jenkins","willardc","","","","","Adopted daughter
+Mrs. Robert Barnes
+Eaton, O.","","15926","1017","290","83"
+"ethel","Ethel Marie","entry","5","Jared Courtland · Belle Brook","jared","George Koch","eugene","","","Ethel Marie
+Married George Koch
+Connersville, Ind.","","16279","928","297","112"
+"eugene","Eugene Earl","entry","6","Ethel Marie · George Koch","ethel","","","","","Eugene Earl","","16319","1046","211","52"
+"glenn","Glenn","entry","5","Jared Courtland · Belle Brook","jared","Freda Keiser","helen","","","Glenn
+Married Freda Keiser
+Near Richmond, Ind.","","16584","933","294","102"
+"helen","Helen Anna-Belle","entry","6","Glenn · Freda Keiser","glenn","","","","","Helen Anna-Belle","","16589","1049","269","49"
+"martha","Martha Adeline","entry","4","Jacob · Matilda Bright","mjacob","Abram Chance","willard ray","","","Martha Adeline
+Married Abram Chance
+Near Laurel, Ind.
+Both deceased","","16896","849","326","123"
+"willard","Willard","entry","5","Martha Adeline · Abram Chance","martha","","","","","Willard","","16886","985","119","42"
+"ray","Ray","entry","5","Martha Adeline · Abram Chance","martha","","","","","Ray","","17094","981","78","46"
+"abram","Abram","entry","3","Peter · Mary Sweazy","peter","Jemima Kunkle","maryel theodore rpenn rsarah rjohn rruth rfrederick abram2","","","Abram
+Born Aug. 21, 1817
+Died Dec. 17, 1893
+Married Jemima Kunkle
+Dallas, Pa.","","18034","693","333","130"
+"maryel","Mary Elizabeth","entry","4","Abram · Jemima Kunkle","abram","Charles M. Maxwell","emma abe charlesm","","","Mary Elizabeth
+Married Charles M. Maxwell
+New York City","","17338","844","355","93"
+"emma","Emma","entry","5","Mary Elizabeth · Charles M. Maxwell","maryel","Charles Bronner[?]","gladys","","","Emma
+Married Charles Bronner[?]","The first letters of the surname are difficult to distinguish. Possibly Bronner or Brommer.","17316","965","310","62"
+"gladys","Gladys","entry","6","Emma · Charles Bronner[?]","emma","","","","","Gladys","","17358","1030","112","40"
+"abe","Abe","entry","5","Mary Elizabeth · Charles M. Maxwell","maryel","Annie","donald abe2","","","Abe
+Married Annie —
+Westfield, N. J.","","17634","968","273","94"
+"donald","Donald Girard","entry","6","Abe · Annie","abe","Helma","dorothy robert","","","Donald Girard
+Married Helma —","","17620","1070","265","61"
+"dorothy","Dorothy","entry","7","Donald Girard · Helma","donald","","","","","Dorothy
+Deceased","","17561","1146","132","64"
+"robert","Robert Donald","entry","7","Donald Girard · Helma","donald","","","","","Robert Donald","","17723","1146","222","56"
+"abe2","Abe’s second marriage","marriage","5","Abe · Annie","abe","","","","","After Annie’s death,
+Abe married —
+Portland, Ore.","","17579","1261","318","116"
+"charlesm","Charles","entry","5","Mary Elizabeth · Charles M. Maxwell","maryel","","","","","Charles","","17942","972","117","42"
+"theodore","Theodore F.","entry","4","Abram · Jemima Kunkle","abram","Lida Barnes","thaddeus edward","","","Theodore F.
+Married Lida Barnes
+Wilkes-Barre, Pa.","","18173","856","318","94"
+"thaddeus","Thaddeus","entry","5","Theodore F. · Lida Barnes","theodore","","","","","Thaddeus
+Deceased","","18106","967","155","65"
+"edward","Edward F.","entry","5","Theodore F. · Lida Barnes","theodore","","","","","Edward F.
+Wilkes-Barre, Pa.","","18301","970","253","73"
+"rpenn","Wm. Penn","entry","4","Abram · Jemima Kunkle","abram","Charlotte","rrosalie remily","","","Wm. Penn
+Born 1847
+Married Charlotte —
+Leading lawyer in Wilkes-Barre","","18610","856","480","132"
+"rrosalie","Rosalie","entry","5","Wm. Penn · Charlotte","rpenn","","","","","Rosalie
+Nun. Convent
+in France","","18590","993","205","86"
+"remily","Emily","entry","5","Wm. Penn · Charlotte","rpenn","— Burlingham","","","","Emily
+Married — Burlingham
+New Jersey","","18826","996","350","112"
+"rsarah","Sarah Adelaide","entry","4","Abram · Jemima Kunkle","abram","","","","","Sarah Adelaide
+Died young","","19140","847","222","82"
+"rjohn","John Jacob","entry","4","Abram · Jemima Kunkle","abram","Mary Atwater","redith redna rjohn2","","","John Jacob
+Married Mary Atwater
+Dallas, Pa.","","19420","840","310","97"
+"redith","Edith L.","entry","5","John Jacob · Mary Atwater","rjohn","Albert G. Stone","rnancy","","","Edith L.
+Married Albert G. Stone
+Ithaca, N. Y.","","19230","952","323","95"
+"rnancy","Nancy","entry","6","Edith L. · Albert G. Stone","redith","","","","","Nancy","","19300","1060","110","38"
+"redna","Edna Marion","entry","5","John Jacob · Mary Atwater","rjohn","Lloyd Garrison Gage","rcornelia","","","Edna Marion
+Married Lloyd Garrison Gage
+Montana","","19557","952","361","96"
+"rcornelia","Mary Cornelia","entry","6","Edna Marion · Lloyd Garrison Gage","redna","Pierre Purves","","","","Mary Cornelia
+Married Pierre Purves
+Chicago","","19560","1064","301","89"
+"rjohn2","John Jacob and Jessie Lynde","marriage","4","John Jacob · Mary Atwater","rjohn","Jessie Lynde","rlynde","","","After Mary’s death,
+John married Jessie Lynde","","19405","1154","417","92"
+"rlynde","Lynde Hunter","entry","5","John Jacob and Jessie Lynde · Jessie Lynde","rjohn2","Mary Shupp","rhunterjohn","","","Lynde Hunter
+Married Mary Shupp
+Baltimore","","19430","1246","320","101"
+"rhunterjohn","John","entry","6","Lynde Hunter · Mary Shupp","rlynde","","","","","John","","19510","1358","100","54"
+"rruth","Ruth E.","entry","4","Abram · Jemima Kunkle","abram","","","","","Ruth E.
+Unmarried
+Deceased","","19860","841","165","84"
+"rfrederick","Frederick S.","entry","4","Abram · Jemima Kunkle","abram","","","","","Frederick S.
+Married
+Boston
+Deceased","","20080","836","168","112"
+"abram2","Abram’s second marriage","marriage","3","Abram · Jemima Kunkle","abram","Margaret Cook","leslie","","","After Jemima’s death,
+Abram married Margaret Cook","","18071","1269","451","95"
+"leslie","Leslie S.","entry","4","Abram’s second marriage · Margaret Cook","abram2","","helenk","","","Leslie S.
+Married","","18163","1373","150","78"
+"helenk","Helen","entry","5","Leslie S.","leslie","— King","","","","Helen
+Married — King","","18129","1462","277","96"
+"rrichard","Richard","entry","3","Peter · Mary Sweazy","peter","Maria Spencer","rclay rmarshall rscott rmarilla rmarvin rabram relisha raddie","","","Richard
+Married Maria Spencer
+Ryman’s Pond, Pa.","","21926","690","374","99"
+"rclay","Clayton J.","entry","4","Richard · Maria Spencer","rrichard","Evelyn Hadsall","rturpin rharry rrose rclay2","","","Clayton J.
+Married Evelyn Hadsall","","20420","798","350","69"
+"rturpin","Edith","entry","5","Clayton J. · Evelyn Hadsall","rclay","Richard Turpin","","","","Edith
+Married Richard Turpin
+Washington, D. C.
+no children","","20335","874","333","100"
+"rharry","Harry","entry","5","Clayton J. · Evelyn Hadsall","rclay","","","","","Harry
+Married
+Died
+no children","","20672","880","154","96"
+"rrose","Rose","entry","5","Clayton J. · Evelyn Hadsall","rclay","","","","","Rose
+Died in
+infancy","","20834","873","132","98"
+"rclay2","Clayton J. and Sarah Johnson","marriage","4","Clayton J. · Evelyn Hadsall","rclay","Sarah Johnson","relizabeth","","","After Evelyn’s death,
+Clayton married Sarah Johnson","","20448","976","455","80"
+"relizabeth","Elizabeth","entry","5","Clayton J. and Sarah Johnson · Sarah Johnson","rclay2","Carl H. Schoch","","","","Elizabeth
+Married Carl H. Schoch
+Died soon after","","20459","1065","351","112"
+"rmarshall","Marshall","entry","4","Richard · Maria Spencer","rrichard","Ruth White","rmarie rasa ralthea rmarshmarilla rpaul rethel rnellie rfrancis","","","Marshall
+Married Ruth White","","21365","798","320","70"
+"rmarie","Marie","entry","5","Marshall · Ruth White","rmarshall","Bert Tompkins","rraymond rrobert","","","Marie
+Married Bert Tompkins","","21016","884","323","60"
+"rraymond","Raymond","entry","6","Marie · Bert Tompkins","rmarie","","","rrobert","","Raymond
+Twins","","21055","957","252","35"
+"rrobert","Robert","entry","6","Marie · Bert Tompkins","rmarie","","","rraymond","","Robert
+Twins","","21055","992","252","34"
+"rasa","Asa","entry","5","Marshall · Ruth White","rmarshall","Helen Smith","rasarichard","","","Asa
+Married Helen Smith","","21365","886","275","62"
+"rasarichard","Richard","entry","6","Asa · Helen Smith","rasa","","","","","Richard","","21416","956","134","52"
+"ralthea","Althea","entry","5","Marshall · Ruth White","rmarshall","George Tompkins","rduane","","","Althea
+Married George Tompkins","","21672","891","316","62"
+"rduane","Duane","entry","6","Althea · George Tompkins","ralthea","","","","","Duane","","21729","965","118","39"
+"rmarshmarilla","Marilla","entry","5","Marshall · Ruth White","rmarshall","","","","","Marilla
+Married","","22005","889","116","62"
+"rpaul","Paul","entry","5","Marshall · Ruth White","rmarshall","","","","","Paul","","22127","888","78","36"
+"rethel","Ethel","entry","5","Marshall · Ruth White","rmarshall","","","","","Ethel
+Married","","22217","885","100","61"
+"rnellie","Nellie","entry","5","Marshall · Ruth White","rmarshall","","","","","Nellie
+Married","","22324","884","108","57"
+"rfrancis","Francis","entry","5","Marshall · Ruth White","rmarshall","","","","","Francis","","22455","882","119","39"
+"rscott","Scott","entry","4","Richard · Maria Spencer","rrichard","Lizzie Pheonin[?]","rcharles rdaisy","","","Scott
+Married Lizzie Pheonin[?]","The ending of Lizzie’s surname is unclear. The writer may have meant Phoenix.","22740","804","321","65"
+"rcharles","Charles","entry","5","Scott · Lizzie Pheonin[?]","rscott","Edith Wagner","rridgeley rleslie","","","Charles
+Married Edith Wagner","","22583","879","285","68"
+"rridgeley","Ridgeley","entry","6","Charles · Edith Wagner","rcharles","","","","","Ridgeley
+Married","","22565","957","119","64"
+"rleslie","Leslie","entry","6","Charles · Edith Wagner","rcharles","","","","","Leslie
+Married","","22734","960","120","57"
+"rdaisy","Daisy","entry","5","Scott · Lizzie Pheonin[?]","rscott","Arthur Webb","rgebhart","","","Daisy
+Married Arthur Webb","","22914","882","258","61"
+"rgebhart","Marie","entry","6","Daisy · Arthur Webb","rdaisy","— Gebhart","","","","Marie
+Married — Gebhart","","22925","952","237","58"
+"rmarilla","Marilla","entry","4","Richard · Maria Spencer","rrichard","Lawrence Brown","","rmarvin","","Twins
+Marilla
+Married Lawrence Brown","","23180","795","332","82"
+"rmarvin","Marvin","entry","4","Richard · Maria Spencer","rrichard","Belle Phoenix","rdee radabelle","rmarilla","","Twins
+Marvin
+Married Belle Phoenix","","23544","794","269","70"
+"rdee","Marvin Dee","entry","5","Marvin · Belle Phoenix","rmarvin","Anna Hayes","rdeelawrence rdeespaul rdeecharles rgerald","radabelle","","Twins
+Marvin Dee
+Married Anna Hayes","","23210","913","267","65"
+"rdeelawrence","Lawrence","entry","6","Marvin Dee · Anna Hayes","rdee","","","","","Lawrence","","23164","988","133","39"
+"rdeespaul","Paul","entry","6","Marvin Dee · Anna Hayes","rdee","","","","","Paul","","23304","987","70","34"
+"rdeecharles","Charles","entry","6","Marvin Dee · Anna Hayes","rdee","","","","","Charles","","23375","984","97","35"
+"rgerald","Gerald","entry","6","Marvin Dee · Anna Hayes","rdee","","","","","Gerald","","23474","980","84","36"
+"radabelle","Adabelle","entry","5","Marvin · Belle Phoenix","rmarvin","Charles Newberry","rnewgeorge rralph","rdee","","Twins
+Adabelle
+Married Charles Newberry","","23550","886","310","85"
+"rnewgeorge","George","entry","6","Adabelle · Charles Newberry","radabelle","","","","","George","","23618","979","104","47"
+"rralph","Ralph","entry","6","Adabelle · Charles Newberry","radabelle","","","","","Ralph","","23742","973","105","42"
+"rabram","Abram","entry","4","Richard · Maria Spencer","rrichard","Liva[?] Case","rfink","","","Abram
+Married Liva[?] Case","The first name may read Lira.","23873","788","223","66"
+"rfink","Mary","entry","5","Abram · Liva[?] Case","rabram","Ralph Fink","ranita","","","Mary
+Married Ralph Fink","","23866","862","233","56"
+"ranita","Anita Jean","entry","6","Mary · Ralph Fink","rfink","","","","","Anita Jean","","23889","929","150","48"
+"relisha","Elisha","entry","4","Richard · Maria Spencer","rrichard","Anna Bunnell","rpickett rgeorge rlawrence rwilson","","","Elisha
+Married Anna Bunnell","","24187","777","267","56"
+"rpickett","Mary","entry","5","Elisha · Anna Bunnell","relisha","John Pickett","rpickrobert","","","Mary
+Married John Pickett","","24100","852","211","53"
+"rpickrobert","Robert","entry","6","Mary · John Pickett","rpickett","","","","","Robert","","24146","908","94","39"
+"rgeorge","George","entry","5","Elisha · Anna Bunnell","relisha","Ethel Straley","revelyn rgeorgemarie rdudley resther","","","George
+Married Ethel Straley","","24312","858","207","56"
+"revelyn","Evelyn","entry","6","George · Ethel Straley","rgeorge","George Moore","","","","Evelyn
+Married George Moore","","24024","979","220","53"
+"rgeorgemarie","Marie","entry","6","George · Ethel Straley","rgeorge","","","","","Marie","","24245","970","81","31"
+"rdudley","Dudley","entry","6","George · Ethel Straley","rgeorge","","","","","Dudley","","24360","965","92","41"
+"resther","Esther","entry","6","George · Ethel Straley","rgeorge","","","","","Esther","","24486","959","79","40"
+"rlawrence","Lawrence","entry","5","Elisha · Anna Bunnell","relisha","","rlawrichard","","","Lawrence
+Married
+Lives in
+Washington
+State","","24583","855","138","110"
+"rlawrichard","Richard","entry","6","Lawrence","rlawrence","","","","","Richard","","24594","966","105","36"
+"rwilson","Wilson","entry","5","Elisha · Anna Bunnell","relisha","Mary Isaacs","rfloyd","","","Wilson
+Married Mary Isaacs","","24723","858","219","58"
+"rfloyd","Floyd","entry","6","Wilson · Mary Isaacs","rwilson","","","","","Floyd","","24772","920","97","47"
+"raddie","Addie","entry","4","Richard · Maria Spencer","rrichard","Wm. F. Austin","rray rolive rarchie","","","Addie
+Married Wm. F. Austin","","25370","792","301","57"
+"rray","E. Ray","entry","5","Addie · Wm. F. Austin","raddie","Lola Mae Guire[?]","rraylawrence rdorothy rlaura rwilma rbetty rwilliam","","","E. Ray
+Married Lola Mae Guire[?]","The spacing of Mae Guire is uncertain. It may read Mac Guire.","24976","864","284","64"
+"rraylawrence","Lawrence","entry","6","E. Ray · Lola Mae Guire[?]","rray","","","","","Lawrence
+Deceased","","24673","1004","138","55"
+"rdorothy","Dorothy","entry","6","E. Ray · Lola Mae Guire[?]","rray","N. Woodlake[?]","","","","Dorothy
+Married N. Woodlake[?]
+Washington, D. C.","The spelling of the surname is uncertain.","24812","1002","220","77"
+"rlaura","Laura","entry","6","E. Ray · Lola Mae Guire[?]","rray","","","","","Laura
+Washington
+D. C.","","25041","1003","132","71"
+"rwilma","Wilma","entry","6","E. Ray · Lola Mae Guire[?]","rray","","","","","Wilma","","25176","1001","100","32"
+"rbetty","Betty","entry","6","E. Ray · Lola Mae Guire[?]","rray","","","","","Betty","","25277","999","70","44"
+"rwilliam","William","entry","6","E. Ray · Lola Mae Guire[?]","rray","","","","","William
+Deceased","","25348","1000","105","57"
+"rolive","Olive","entry","5","Addie · Wm. F. Austin","raddie","Clyde Egelston","radah ralva","","","Olive
+Married Clyde Egelston","","25518","870","269","64"
+"radah","Adah","entry","6","Olive · Clyde Egelston","rolive","Clarence Besteder","","","","Adah
+Married Clarence Besteder","","25450","942","248","49"
+"ralva","Alva","entry","6","Olive · Clyde Egelston","rolive","Helen Himmler","ralvarobert","","","Alva
+Married Helen Himmler","","25702","944","252","55"
+"ralvarobert","Robert","entry","7","Alva · Helen Himmler","ralva","","","","","Robert","","25761","1012","90","38"
+"rarchie","William Archie","entry","5","Addie · Wm. F. Austin","raddie","Oce[?] Williams","","","","William Archie
+Married Oce[?] Williams","The given name looks like Oce.","25930","865","258","55"
+"john","John","entry","2","George Ryman · Kate Motley","george","","","","nothing","John","","14762","510","98","53"
+"jacob","Jacob","entry","2","George Ryman · Kate Motley","george","","","","nothing","Jacob","","14978","518","109","56"
+"kate","Kate","entry","2","George Ryman · Kate Motley","george","","","","nothing","Kate","","15214","526","108","51"

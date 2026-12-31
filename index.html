@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='30' fill='%231e5646'%3ER%3C/text%3E%3C/svg%3E"><title>The Ryman Family · 1942</title>
+<meta name="theme-color" content="#faf9f5">
+<link href="style.css" rel="stylesheet">
+<script src="records.js" defer></script><script src="archive.js" defer></script>
+</head>
+<body>
+<header>
+<button id="brand" title="Return to the opening of the scroll"><svg viewBox="0 0 64 68" width="48" height="52" aria-hidden="true" fill="currentColor">
+<defs><g id="twig"><path d="M32 43Q33 28 32 16" fill="none" stroke="currentColor" stroke-width="2"/><path d="M32 20Q23 12 32 1Q41 12 32 20M31 31Q20 30 20 17Q31 19 31 31M33 31Q44 30 44 17Q33 19 33 31"/></g></defs>
+<use href="#twig"/><use href="#twig" transform="rotate(-42 32 44) scale(.84) translate(6 8)"/><use href="#twig" transform="rotate(42 32 44) scale(.84) translate(6 8)"/><path d="M28 46Q13 35 2 40Q12 52 28 46M36 46Q51 35 62 40Q52 52 36 46M30 32C31 49 32 52 16 56Q25 57 30 54L23 63L32 57L41 63L34 54Q39 57 48 56C32 52 33 49 34 32Z"/></svg><span>The Ryman Family</span></button>
+<nav><button data-view="scroll"><i data-icon="scroll"></i>Scroll</button><button data-view="tree"><i data-icon="tree"></i>Family tree</button><button data-view="text"><i data-icon="book"></i>Transcript</button></nav>
+<div class="access">
+<div id="find"><i data-icon="search"></i><input type="search" autocomplete="off" spellcheck="false" id="q" aria-label="Search all names, places, and text" placeholder="Search names, places, dates" aria-controls="results" aria-expanded="false"><kbd>⌘ K</kbd><section id="results" hidden></section></div>
+<button id="downloads" class="icon" title="Download files" aria-label="Download files" aria-expanded="false"><i data-icon="download"></i></button>
+<section id="menu" hidden><a href="scroll.jpg" download="Family Tree Scroll.jpg">Original scroll <small>JPG</small></a><a href="transcript.txt" download>Full transcript <small>TXT</small></a><a href="family-tree.csv" download>Family tree <small>CSV</small></a><a href="records.json" download>All entries <small>JSON</small></a></section>
+</div>
+</header>
+<main>
+<section id="work">
+<div id="viewer" tabindex="0" aria-label="Scroll viewer. Use arrow keys to pan, plus and minus to zoom.">
+<div id="sheet"><div id="tiles"></div><div id="marks"></div></div>
+<div id="canopy" hidden></div>
+</div>
+<div id="tools"><button class="icon" id="minus" aria-label="Zoom out" title="Zoom out"><i data-icon="minus"></i></button><button id="percent" title="Reset zoom" aria-label="Reset zoom"></button><button class="icon" id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button><b></b><button class="icon" id="fit" title="Fit to screen" aria-label="Fit to screen"><i data-icon="fit"></i></button><button id="home" class="icon" title="Opening view" aria-label="Opening view"><i data-icon="home"></i></button></div>
+<div id="hint"><i data-icon="hand"></i><span>Drag to move &nbsp; · &nbsp; Hover to read &nbsp; · &nbsp; Click to select</span></div>
+<div id="atlas"><div id="minimap" role="slider" aria-label="Position on scroll" aria-valuemin="0" aria-valuemax="100" tabindex="0"><div id="window"></div></div></div>
+<section id="reading" tabindex="0" hidden></section>
+</section>
+<aside id="inspector" aria-label="Selected record"><div id="bar"><span id="state"></span><div><button id="prev" class="icon" title="Previous entry" aria-label="Previous entry"><i data-icon="left"></i></button><button id="next" class="icon" title="Next entry" aria-label="Next entry"><i data-icon="right"></i></button><button id="fold" class="icon" aria-label="Toggle details"><i data-icon="down"></i></button></div></div><article id="card"></article></aside>
+</main>
+</body></html>
